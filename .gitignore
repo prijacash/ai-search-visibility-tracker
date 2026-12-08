@@ -1,0 +1,13 @@
+node_modules
+.next
+out
+.vercel
+.env
+.env*.local
+*.tsbuildinfo
+npm-debug.log*
+
+# Local check output. Committed sample-*.json files are the fictional history.
+data/runs/*
+!data/runs/sample-*.json
+!data/runs/.gitkeep

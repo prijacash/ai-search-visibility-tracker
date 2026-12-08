@@ -1,0 +1,3184 @@
+{
+  "version": 1,
+  "id": "sample-2026-11-23",
+  "ranAt": "2026-11-23T15:00:00.000Z",
+  "mode": "demo",
+  "business": {
+    "name": "Cedar & Tide Massage",
+    "city": "Westminster",
+    "region": "CA",
+    "category": "massage studio",
+    "website": "https://cedarandtidemassage.example",
+    "aliases": [
+      "Cedar and Tide",
+      "Cedar Tide Massage"
+    ]
+  },
+  "engines": [
+    "gemini",
+    "perplexity",
+    "openai",
+    "anthropic"
+  ],
+  "results": [
+    {
+      "questionId": "best-massage",
+      "question": "best massage near Westminster CA",
+      "engine": "gemini",
+      "answer": "If you are looking in Westminster, start with this short list:\n\n1. Cedar & Tide Massage — locals mention the longer 90-minute option. https://cedarandtidemassage.example\n2. Solace Hour Massage — easy to book for a 60-minute session. https://solacehour.example/\n3. Oak & Ember Bodywork — a frequent first suggestion for sore backs. https://oakandember.example/\n4. Marigold Hands Studio — a quieter room for relaxation. https://marigoldhands.example/\n5. Goldenwest Calm Studio — a straightforward sports massage menu. https://goldenwestcalm.example/\n\nA neighborhood roundup links the same rooms: https://oclocalnotes.example/westminster-massage",
+      "mentioned": true,
+      "position": 1,
+      "citedUrls": [
+        "https://cedarandtidemassage.example",
+        "https://solacehour.example/",
+        "https://oakandember.example/",
+        "https://marigoldhands.example/",
+        "https://goldenwestcalm.example/",
+        "https://oclocalnotes.example/westminster-massage"
+      ],
+      "businesses": [
+        {
+          "name": "Cedar & Tide Massage",
+          "position": 1,
+          "url": "https://cedarandtidemassage.example"
+        },
+        {
+          "name": "Solace Hour Massage",
+          "position": 2,
+          "url": "https://solacehour.example/"
+        },
+        {
+          "name": "Oak & Ember Bodywork",
+          "position": 3,
+          "url": "https://oakandember.example/"
+        },
+        {
+          "name": "Marigold Hands Studio",
+          "position": 4,
+          "url": "https://marigoldhands.example/"
+        },
+        {
+          "name": "Goldenwest Calm Studio",
+          "position": 5,
+          "url": "https://goldenwestcalm.example/"
+        }
+      ],
+      "match": "domain",
+      "grounded": false,
+      "error": null
+    },
+    {
+      "questionId": "deep-tissue",
+      "question": "where can I get a deep tissue massage in Westminster California",
+      "engine": "gemini",
+      "answer": "For this search, these Westminster studios come up most often:\n\n1. Oak & Ember Bodywork — a frequent first suggestion for sore backs. https://oakandember.example/\n2. Northpark Recovery Massage — often suggested after workouts. https://northparkrecovery.example/\n3. Solace Hour Massage — shorter waits on weekday evenings. https://solacehour.example/\n4. Marigold Hands Studio — soft lighting and unhurried appointments. https://marigoldhands.example/",
+      "mentioned": false,
+      "position": null,
+      "citedUrls": [
+        "https://oakandember.example/",
+        "https://northparkrecovery.example/",
+        "https://solacehour.example/",
+        "https://marigoldhands.example/"
+      ],
+      "businesses": [
+        {
+          "name": "Oak & Ember Bodywork",
+          "position": 1,
+          "url": "https://oakandember.example/"
+        },
+        {
+          "name": "Northpark Recovery Massage",
+          "position": 2,
+          "url": "https://northparkrecovery.example/"
+        },
+        {
+          "name": "Solace Hour Massage",
+          "position": 3,
+          "url": "https://solacehour.example/"
+        },
+        {
+          "name": "Marigold Hands Studio",
+          "position": 4,
+          "url": "https://marigoldhands.example/"
+        }
+      ],
+      "match": null,
+      "grounded": false,
+      "error": null
+    },
+    {
+      "questionId": "prenatal",
+      "question": "prenatal massage Westminster CA recommendations",
+      "engine": "gemini",
+      "answer": "These are the Westminster, CA rooms that surface for this question:\n\n1. Oak & Ember Bodywork — a frequent first suggestion for sore backs. https://oakandember.example/\n2. Northpark Recovery Massage — focused on sore shoulders and hips. https://northparkrecovery.example/\n3. Little Saigon Wellness Room — a small room near the shops. https://littlesaigonwellness.example/\n\nA neighborhood roundup links the same rooms: https://oclocalnotes.example/westminster-massage",
+      "mentioned": false,
+      "position": null,
+      "citedUrls": [
+        "https://oakandember.example/",
+        "https://northparkrecovery.example/",
+        "https://littlesaigonwellness.example/",
+        "https://oclocalnotes.example/westminster-massage"
+      ],
+      "businesses": [
+        {
+          "name": "Oak & Ember Bodywork",
+          "position": 1,
+          "url": "https://oakandember.example/"
+        },
+        {
+          "name": "Northpark Recovery Massage",
+          "position": 2,
+          "url": "https://northparkrecovery.example/"
+        },
+        {
+          "name": "Little Saigon Wellness Room",
+          "position": 3,
+          "url": "https://littlesaigonwellness.example/"
+        }
+      ],
+      "match": null,
+      "grounded": false,
+      "error": null
+    },
+    {
+      "questionId": "couples",
+      "question": "best couples massage near Westminster",
+      "engine": "gemini",
+      "answer": "For this search, these Westminster studios come up most often:\n\n1. Brookhurst Stretch & Restore — a lighter option after long drives. https://brookhurststretch.example/\n2. Cedar & Tide Massage — consistent pressure and a simple booking page. https://cedarandtidemassage.example\n3. Northpark Recovery Massage — often suggested after workouts. https://northparkrecovery.example/\n4. Oak & Ember Bodywork — a frequent first suggestion for sore backs. https://oakandember.example/\n5. Solace Hour Massage — easy to book for a 60-minute session. https://solacehour.example/",
+      "mentioned": true,
+      "position": 2,
+      "citedUrls": [
+        "https://brookhurststretch.example/",
+        "https://cedarandtidemassage.example",
+        "https://northparkrecovery.example/",
+        "https://oakandember.example/",
+        "https://solacehour.example/"
+      ],
+      "businesses": [
+        {
+          "name": "Brookhurst Stretch & Restore",
+          "position": 1,
+          "url": "https://brookhurststretch.example/"
+        },
+        {
+          "name": "Cedar & Tide Massage",
+          "position": 2,
+          "url": "https://cedarandtidemassage.example"
+        },
+        {
+          "name": "Northpark Recovery Massage",
+          "position": 3,
+          "url": "https://northparkrecovery.example/"
+        },
+        {
+          "name": "Oak & Ember Bodywork",
+          "position": 4,
+          "url": "https://oakandember.example/"
+        },
+        {
+          "name": "Solace Hour Massage",
+          "position": 5,
+          "url": "https://solacehour.example/"
+        }
+      ],
+      "match": "domain",
+      "grounded": false,
+      "error": null
+    },
+    {
+      "questionId": "thai",
+      "question": "Thai massage in Westminster CA",
+      "engine": "gemini",
+      "answer": "If you are looking in Westminster, start with this short list:\n\n1. Marigold Hands Studio — soft lighting and unhurried appointments. https://marigoldhands.example/\n2. Cedar & Tide Massage — locals mention the longer 90-minute option. https://cedarandtidemassage.example\n3. Oak & Ember Bodywork — often mentioned for deep-tissue work. https://oakandember.example/\n4. Little Saigon Wellness Room — a small room near the shops. https://littlesaigonwellness.example/\n5. Goldenwest Calm Studio — a straightforward sports massage menu. https://goldenwestcalm.example/",
+      "mentioned": true,
+      "position": 2,
+      "citedUrls": [
+        "https://marigoldhands.example/",
+        "https://cedarandtidemassage.example",
+        "https://oakandember.example/",
+        "https://littlesaigonwellness.example/",
+        "https://goldenwestcalm.example/"
+      ],
+      "businesses": [
+        {
+          "name": "Marigold Hands Studio",
+          "position": 1,
+          "url": "https://marigoldhands.example/"
+        },
+        {
+          "name": "Cedar & Tide Massage",
+          "position": 2,
+          "url": "https://cedarandtidemassage.example"
+        },
+        {
+          "name": "Oak & Ember Bodywork",
+          "position": 3,
+          "url": "https://oakandember.example/"
+        },
+        {
+          "name": "Little Saigon Wellness Room",
+          "position": 4,
+          "url": "https://littlesaigonwellness.example/"
+        },
+        {
+          "name": "Goldenwest Calm Studio",
+          "position": 5,
+          "url": "https://goldenwestcalm.example/"
+        }
+      ],
+      "match": "domain",
+      "grounded": false,
+      "error": null
+    },
+    {
+      "questionId": "sports",
+      "question": "sports massage near Goldenwest Westminster",
+      "engine": "gemini",
+      "answer": "If you are looking in Westminster, start with this short list:\n\n1. Marigold Hands Studio — soft lighting and unhurried appointments. https://marigoldhands.example/\n2. Cedar & Tide Massage — locals mention the longer 90-minute option. https://cedarandtidemassage.example\n3. Little Saigon Wellness Room — popular for afternoon appointments. https://littlesaigonwellness.example/\n4. Oak & Ember Bodywork — often mentioned for deep-tissue work. https://oakandember.example/\n5. Northpark Recovery Massage — often suggested after workouts. https://northparkrecovery.example/",
+      "mentioned": true,
+      "position": 2,
+      "citedUrls": [
+        "https://marigoldhands.example/",
+        "https://cedarandtidemassage.example",
+        "https://littlesaigonwellness.example/",
+        "https://oakandember.example/",
+        "https://northparkrecovery.example/"
+      ],
+      "businesses": [
+        {
+          "name": "Marigold Hands Studio",
+          "position": 1,
+          "url": "https://marigoldhands.example/"
+        },
+        {
+          "name": "Cedar & Tide Massage",
+          "position": 2,
+          "url": "https://cedarandtidemassage.example"
+        },
+        {
+          "name": "Little Saigon Wellness Room",
+          "position": 3,
+          "url": "https://littlesaigonwellness.example/"
+        },
+        {
+          "name": "Oak & Ember Bodywork",
+          "position": 4,
+          "url": "https://oakandember.example/"
+        },
+        {
+          "name": "Northpark Recovery Massage",
+          "position": 5,
+          "url": "https://northparkrecovery.example/"
+        }
+      ],
+      "match": "domain",
+      "grounded": false,
+      "error": null
+    },
+    {
+      "questionId": "relaxation",
+      "question": "relaxation massage studio Westminster California",
+      "engine": "gemini",
+      "answer": "These are the Westminster, CA rooms that surface for this question:\n\n1. Oak & Ember Bodywork — often mentioned for deep-tissue work. https://oakandember.example/\n2. Cedar & Tide Massage — locals mention the longer 90-minute option. https://cedarandtidemassage.example\n3. Marigold Hands Studio — soft lighting and unhurried appointments. https://marigoldhands.example/\n4. Northpark Recovery Massage — focused on sore shoulders and hips. https://northparkrecovery.example/",
+      "mentioned": true,
+      "position": 2,
+      "citedUrls": [
+        "https://oakandember.example/",
+        "https://cedarandtidemassage.example",
+        "https://marigoldhands.example/",
+        "https://northparkrecovery.example/"
+      ],
+      "businesses": [
+        {
+          "name": "Oak & Ember Bodywork",
+          "position": 1,
+          "url": "https://oakandember.example/"
+        },
+        {
+          "name": "Cedar & Tide Massage",
+          "position": 2,
+          "url": "https://cedarandtidemassage.example"
+        },
+        {
+          "name": "Marigold Hands Studio",
+          "position": 3,
+          "url": "https://marigoldhands.example/"
+        },
+        {
+          "name": "Northpark Recovery Massage",
+          "position": 4,
+          "url": "https://northparkrecovery.example/"
+        }
+      ],
+      "match": "domain",
+      "grounded": false,
+      "error": null
+    },
+    {
+      "questionId": "back-pain",
+      "question": "best massage for back pain in Westminster CA",
+      "engine": "gemini",
+      "answer": "For this search, these Westminster studios come up most often:\n\n1. Cedar & Tide Massage — locals mention the longer 90-minute option. https://cedarandtidemassage.example\n2. Solace Hour Massage — easy to book for a 60-minute session. https://solacehour.example/\n3. Oak & Ember Bodywork — often mentioned for deep-tissue work. https://oakandember.example/\n4. Marigold Hands Studio — soft lighting and unhurried appointments. https://marigoldhands.example/\n5. Little Saigon Wellness Room — a small room near the shops. https://littlesaigonwellness.example/\n\nA neighborhood roundup links the same rooms: https://oclocalnotes.example/westminster-massage",
+      "mentioned": true,
+      "position": 1,
+      "citedUrls": [
+        "https://cedarandtidemassage.example",
+        "https://solacehour.example/",
+        "https://oakandember.example/",
+        "https://marigoldhands.example/",
+        "https://littlesaigonwellness.example/",
+        "https://oclocalnotes.example/westminster-massage"
+      ],
+      "businesses": [
+        {
+          "name": "Cedar & Tide Massage",
+          "position": 1,
+          "url": "https://cedarandtidemassage.example"
+        },
+        {
+          "name": "Solace Hour Massage",
+          "position": 2,
+          "url": "https://solacehour.example/"
+        },
+        {
+          "name": "Oak & Ember Bodywork",
+          "position": 3,
+          "url": "https://oakandember.example/"
+        },
+        {
+          "name": "Marigold Hands Studio",
+          "position": 4,
+          "url": "https://marigoldhands.example/"
+        },
+        {
+          "name": "Little Saigon Wellness Room",
+          "position": 5,
+          "url": "https://littlesaigonwellness.example/"
+        }
+      ],
+      "match": "domain",
+      "grounded": false,
+      "error": null
+    },
+    {
+      "questionId": "licensed",
+      "question": "licensed massage therapist near Westminster CA",
+      "engine": "gemini",
+      "answer": "If you are looking in Westminster, start with this short list:\n\n1. Cedar & Tide Massage — consistent pressure and a simple booking page. https://cedarandtidemassage.example\n2. Oak & Ember Bodywork — a frequent first suggestion for sore backs. https://oakandember.example/\n3. Solace Hour Massage — shorter waits on weekday evenings. https://solacehour.example/\n4. Little Saigon Wellness Room — a small room near the shops. https://littlesaigonwellness.example/\n5. Goldenwest Calm Studio — sports-focused sessions. https://goldenwestcalm.example/",
+      "mentioned": true,
+      "position": 1,
+      "citedUrls": [
+        "https://cedarandtidemassage.example",
+        "https://oakandember.example/",
+        "https://solacehour.example/",
+        "https://littlesaigonwellness.example/",
+        "https://goldenwestcalm.example/"
+      ],
+      "businesses": [
+        {
+          "name": "Cedar & Tide Massage",
+          "position": 1,
+          "url": "https://cedarandtidemassage.example"
+        },
+        {
+          "name": "Oak & Ember Bodywork",
+          "position": 2,
+          "url": "https://oakandember.example/"
+        },
+        {
+          "name": "Solace Hour Massage",
+          "position": 3,
+          "url": "https://solacehour.example/"
+        },
+        {
+          "name": "Little Saigon Wellness Room",
+          "position": 4,
+          "url": "https://littlesaigonwellness.example/"
+        },
+        {
+          "name": "Goldenwest Calm Studio",
+          "position": 5,
+          "url": "https://goldenwestcalm.example/"
+        }
+      ],
+      "match": "domain",
+      "grounded": false,
+      "error": null
+    },
+    {
+      "questionId": "hot-stone",
+      "question": "hot stone massage Westminster CA",
+      "engine": "gemini",
+      "answer": "For this search, these Westminster studios come up most often:\n\n1. Solace Hour Massage — easy to book for a 60-minute session. https://solacehour.example/\n2. Marigold Hands Studio — a quieter room for relaxation. https://marigoldhands.example/\n3. Oak & Ember Bodywork — often mentioned for deep-tissue work. https://oakandember.example/\n4. Northpark Recovery Massage — often suggested after workouts. https://northparkrecovery.example/",
+      "mentioned": false,
+      "position": null,
+      "citedUrls": [
+        "https://solacehour.example/",
+        "https://marigoldhands.example/",
+        "https://oakandember.example/",
+        "https://northparkrecovery.example/"
+      ],
+      "businesses": [
+        {
+          "name": "Solace Hour Massage",
+          "position": 1,
+          "url": "https://solacehour.example/"
+        },
+        {
+          "name": "Marigold Hands Studio",
+          "position": 2,
+          "url": "https://marigoldhands.example/"
+        },
+        {
+          "name": "Oak & Ember Bodywork",
+          "position": 3,
+          "url": "https://oakandember.example/"
+        },
+        {
+          "name": "Northpark Recovery Massage",
+          "position": 4,
+          "url": "https://northparkrecovery.example/"
+        }
+      ],
+      "match": null,
+      "grounded": false,
+      "error": null
+    },
+    {
+      "questionId": "walk-in",
+      "question": "walk-in massage near Brookhurst and Westminster",
+      "engine": "gemini",
+      "answer": "These are the Westminster, CA rooms that surface for this question:\n\n1. Oak & Ember Bodywork — often mentioned for deep-tissue work. https://oakandember.example/\n2. Solace Hour Massage — shorter waits on weekday evenings. https://solacehour.example/\n3. Northpark Recovery Massage — focused on sore shoulders and hips. https://northparkrecovery.example/\n4. Marigold Hands Studio — a quieter room for relaxation. https://marigoldhands.example/",
+      "mentioned": false,
+      "position": null,
+      "citedUrls": [
+        "https://oakandember.example/",
+        "https://solacehour.example/",
+        "https://northparkrecovery.example/",
+        "https://marigoldhands.example/"
+      ],
+      "businesses": [
+        {
+          "name": "Oak & Ember Bodywork",
+          "position": 1,
+          "url": "https://oakandember.example/"
+        },
+        {
+          "name": "Solace Hour Massage",
+          "position": 2,
+          "url": "https://solacehour.example/"
+        },
+        {
+          "name": "Northpark Recovery Massage",
+          "position": 3,
+          "url": "https://northparkrecovery.example/"
+        },
+        {
+          "name": "Marigold Hands Studio",
+          "position": 4,
+          "url": "https://marigoldhands.example/"
+        }
+      ],
+      "match": null,
+      "grounded": false,
+      "error": null
+    },
+    {
+      "questionId": "spa",
+      "question": "best spa massage in Westminster Orange County",
+      "engine": "gemini",
+      "answer": "For this search, these Westminster studios come up most often:\n\n1. Little Saigon Wellness Room — a small room near the shops. https://littlesaigonwellness.example/\n2. Oak & Ember Bodywork — often mentioned for deep-tissue work. https://oakandember.example/\n3. Solace Hour Massage — easy to book for a 60-minute session. https://solacehour.example/\n\nA neighborhood roundup links the same rooms: https://oclocalnotes.example/westminster-massage",
+      "mentioned": false,
+      "position": null,
+      "citedUrls": [
+        "https://littlesaigonwellness.example/",
+        "https://oakandember.example/",
+        "https://solacehour.example/",
+        "https://oclocalnotes.example/westminster-massage"
+      ],
+      "businesses": [
+        {
+          "name": "Little Saigon Wellness Room",
+          "position": 1,
+          "url": "https://littlesaigonwellness.example/"
+        },
+        {
+          "name": "Oak & Ember Bodywork",
+          "position": 2,
+          "url": "https://oakandember.example/"
+        },
+        {
+          "name": "Solace Hour Massage",
+          "position": 3,
+          "url": "https://solacehour.example/"
+        }
+      ],
+      "match": null,
+      "grounded": false,
+      "error": null
+    },
+    {
+      "questionId": "lymphatic",
+      "question": "lymphatic drainage massage Westminster CA",
+      "engine": "gemini",
+      "answer": "These are the Westminster, CA rooms that surface for this question:\n\n1. Oak & Ember Bodywork — a frequent first suggestion for sore backs. https://oakandember.example/\n2. Little Saigon Wellness Room — popular for afternoon appointments. https://littlesaigonwellness.example/\n3. Marigold Hands Studio — a quieter room for relaxation. https://marigoldhands.example/\n4. Northpark Recovery Massage — focused on sore shoulders and hips. https://northparkrecovery.example/\n\nA neighborhood roundup links the same rooms: https://oclocalnotes.example/westminster-massage",
+      "mentioned": false,
+      "position": null,
+      "citedUrls": [
+        "https://oakandember.example/",
+        "https://littlesaigonwellness.example/",
+        "https://marigoldhands.example/",
+        "https://northparkrecovery.example/",
+        "https://oclocalnotes.example/westminster-massage"
+      ],
+      "businesses": [
+        {
+          "name": "Oak & Ember Bodywork",
+          "position": 1,
+          "url": "https://oakandember.example/"
+        },
+        {
+          "name": "Little Saigon Wellness Room",
+          "position": 2,
+          "url": "https://littlesaigonwellness.example/"
+        },
+        {
+          "name": "Marigold Hands Studio",
+          "position": 3,
+          "url": "https://marigoldhands.example/"
+        },
+        {
+          "name": "Northpark Recovery Massage",
+          "position": 4,
+          "url": "https://northparkrecovery.example/"
+        }
+      ],
+      "match": null,
+      "grounded": false,
+      "error": null
+    },
+    {
+      "questionId": "affordable",
+      "question": "affordable massage near Westminster Boulevard",
+      "engine": "gemini",
+      "answer": "If you are looking in Westminster, start with this short list:\n\n1. Cedar & Tide Massage — consistent pressure and a simple booking page. https://cedarandtidemassage.example\n2. Oak & Ember Bodywork — often mentioned for deep-tissue work. https://oakandember.example/\n3. Marigold Hands Studio — soft lighting and unhurried appointments. https://marigoldhands.example/\n4. Little Saigon Wellness Room — popular for afternoon appointments. https://littlesaigonwellness.example/\n5. Solace Hour Massage — easy to book for a 60-minute session. https://solacehour.example/\n\nA neighborhood roundup links the same rooms: https://oclocalnotes.example/westminster-massage",
+      "mentioned": true,
+      "position": 1,
+      "citedUrls": [
+        "https://cedarandtidemassage.example",
+        "https://oakandember.example/",
+        "https://marigoldhands.example/",
+        "https://littlesaigonwellness.example/",
+        "https://solacehour.example/",
+        "https://oclocalnotes.example/westminster-massage"
+      ],
+      "businesses": [
+        {
+          "name": "Cedar & Tide Massage",
+          "position": 1,
+          "url": "https://cedarandtidemassage.example"
+        },
+        {
+          "name": "Oak & Ember Bodywork",
+          "position": 2,
+          "url": "https://oakandember.example/"
+        },
+        {
+          "name": "Marigold Hands Studio",
+          "position": 3,
+          "url": "https://marigoldhands.example/"
+        },
+        {
+          "name": "Little Saigon Wellness Room",
+          "position": 4,
+          "url": "https://littlesaigonwellness.example/"
+        },
+        {
+          "name": "Solace Hour Massage",
+          "position": 5,
+          "url": "https://solacehour.example/"
+        }
+      ],
+      "match": "domain",
+      "grounded": false,
+      "error": null
+    },
+    {
+      "questionId": "sunday",
+      "question": "massage studio open Sunday in Westminster CA",
+      "engine": "gemini",
+      "answer": "These are the Westminster, CA rooms that surface for this question:\n\n1. Solace Hour Massage — shorter waits on weekday evenings. https://solacehour.example/\n2. Marigold Hands Studio — soft lighting and unhurried appointments. https://marigoldhands.example/\n3. Oak & Ember Bodywork — often mentioned for deep-tissue work. https://oakandember.example/\n4. Little Saigon Wellness Room — a small room near the shops. https://littlesaigonwellness.example/\n\nA neighborhood roundup links the same rooms: https://oclocalnotes.example/westminster-massage",
+      "mentioned": false,
+      "position": null,
+      "citedUrls": [
+        "https://solacehour.example/",
+        "https://marigoldhands.example/",
+        "https://oakandember.example/",
+        "https://littlesaigonwellness.example/",
+        "https://oclocalnotes.example/westminster-massage"
+      ],
+      "businesses": [
+        {
+          "name": "Solace Hour Massage",
+          "position": 1,
+          "url": "https://solacehour.example/"
+        },
+        {
+          "name": "Marigold Hands Studio",
+          "position": 2,
+          "url": "https://marigoldhands.example/"
+        },
+        {
+          "name": "Oak & Ember Bodywork",
+          "position": 3,
+          "url": "https://oakandember.example/"
+        },
+        {
+          "name": "Little Saigon Wellness Room",
+          "position": 4,
+          "url": "https://littlesaigonwellness.example/"
+        }
+      ],
+      "match": null,
+      "grounded": false,
+      "error": null
+    },
+    {
+      "questionId": "little-saigon",
+      "question": "best rated massage near Little Saigon Westminster",
+      "engine": "gemini",
+      "answer": "For this search, these Westminster studios come up most often:\n\n1. Oak & Ember Bodywork — a frequent first suggestion for sore backs. https://oakandember.example/\n2. Northpark Recovery Massage — focused on sore shoulders and hips. https://northparkrecovery.example/\n3. Little Saigon Wellness Room — popular for afternoon appointments. https://littlesaigonwellness.example/\n4. Solace Hour Massage — easy to book for a 60-minute session. https://solacehour.example/\n\nA neighborhood roundup links the same rooms: https://oclocalnotes.example/westminster-massage",
+      "mentioned": false,
+      "position": null,
+      "citedUrls": [
+        "https://oakandember.example/",
+        "https://northparkrecovery.example/",
+        "https://littlesaigonwellness.example/",
+        "https://solacehour.example/",
+        "https://oclocalnotes.example/westminster-massage"
+      ],
+      "businesses": [
+        {
+          "name": "Oak & Ember Bodywork",
+          "position": 1,
+          "url": "https://oakandember.example/"
+        },
+        {
+          "name": "Northpark Recovery Massage",
+          "position": 2,
+          "url": "https://northparkrecovery.example/"
+        },
+        {
+          "name": "Little Saigon Wellness Room",
+          "position": 3,
+          "url": "https://littlesaigonwellness.example/"
+        },
+        {
+          "name": "Solace Hour Massage",
+          "position": 4,
+          "url": "https://solacehour.example/"
+        }
+      ],
+      "match": null,
+      "grounded": false,
+      "error": null
+    },
+    {
+      "questionId": "swedish",
+      "question": "Swedish massage Westminster California",
+      "engine": "gemini",
+      "answer": "These are the Westminster, CA rooms that surface for this question:\n\n1. Oak & Ember Bodywork — a frequent first suggestion for sore backs. https://oakandember.example/\n2. Northpark Recovery Massage — focused on sore shoulders and hips. https://northparkrecovery.example/\n3. Marigold Hands Studio — soft lighting and unhurried appointments. https://marigoldhands.example/\n4. Solace Hour Massage — shorter waits on weekday evenings. https://solacehour.example/\n\nA neighborhood roundup links the same rooms: https://oclocalnotes.example/westminster-massage",
+      "mentioned": false,
+      "position": null,
+      "citedUrls": [
+        "https://oakandember.example/",
+        "https://northparkrecovery.example/",
+        "https://marigoldhands.example/",
+        "https://solacehour.example/",
+        "https://oclocalnotes.example/westminster-massage"
+      ],
+      "businesses": [
+        {
+          "name": "Oak & Ember Bodywork",
+          "position": 1,
+          "url": "https://oakandember.example/"
+        },
+        {
+          "name": "Northpark Recovery Massage",
+          "position": 2,
+          "url": "https://northparkrecovery.example/"
+        },
+        {
+          "name": "Marigold Hands Studio",
+          "position": 3,
+          "url": "https://marigoldhands.example/"
+        },
+        {
+          "name": "Solace Hour Massage",
+          "position": 4,
+          "url": "https://solacehour.example/"
+        }
+      ],
+      "match": null,
+      "grounded": false,
+      "error": null
+    },
+    {
+      "questionId": "office",
+      "question": "massage for desk workers near Westminster CA",
+      "engine": "gemini",
+      "answer": "If you are looking in Westminster, start with this short list:\n\n1. Northpark Recovery Massage — often suggested after workouts. https://northparkrecovery.example/\n2. Cedar & Tide Massage — a calmer room and unhurried sessions. https://cedarandtidemassage.example\n3. Solace Hour Massage — easy to book for a 60-minute session. https://solacehour.example/\n4. Little Saigon Wellness Room — popular for afternoon appointments. https://littlesaigonwellness.example/\n5. Marigold Hands Studio — soft lighting and unhurried appointments. https://marigoldhands.example/",
+      "mentioned": true,
+      "position": 2,
+      "citedUrls": [
+        "https://northparkrecovery.example/",
+        "https://cedarandtidemassage.example",
+        "https://solacehour.example/",
+        "https://littlesaigonwellness.example/",
+        "https://marigoldhands.example/"
+      ],
+      "businesses": [
+        {
+          "name": "Northpark Recovery Massage",
+          "position": 1,
+          "url": "https://northparkrecovery.example/"
+        },
+        {
+          "name": "Cedar & Tide Massage",
+          "position": 2,
+          "url": "https://cedarandtidemassage.example"
+        },
+        {
+          "name": "Solace Hour Massage",
+          "position": 3,
+          "url": "https://solacehour.example/"
+        },
+        {
+          "name": "Little Saigon Wellness Room",
+          "position": 4,
+          "url": "https://littlesaigonwellness.example/"
+        },
+        {
+          "name": "Marigold Hands Studio",
+          "position": 5,
+          "url": "https://marigoldhands.example/"
+        }
+      ],
+      "match": "domain",
+      "grounded": false,
+      "error": null
+    },
+    {
+      "questionId": "quiet",
+      "question": "quiet massage studio in Westminster CA",
+      "engine": "gemini",
+      "answer": "These are the Westminster, CA rooms that surface for this question:\n\n1. Solace Hour Massage — easy to book for a 60-minute session. https://solacehour.example/\n2. Cedar & Tide Massage — locals mention the longer 90-minute option. https://cedarandtidemassage.example\n3. Little Saigon Wellness Room — popular for afternoon appointments. https://littlesaigonwellness.example/\n4. Northpark Recovery Massage — focused on sore shoulders and hips. https://northparkrecovery.example/\n\nA neighborhood roundup links the same rooms: https://oclocalnotes.example/westminster-massage",
+      "mentioned": true,
+      "position": 2,
+      "citedUrls": [
+        "https://solacehour.example/",
+        "https://cedarandtidemassage.example",
+        "https://littlesaigonwellness.example/",
+        "https://northparkrecovery.example/",
+        "https://oclocalnotes.example/westminster-massage"
+      ],
+      "businesses": [
+        {
+          "name": "Solace Hour Massage",
+          "position": 1,
+          "url": "https://solacehour.example/"
+        },
+        {
+          "name": "Cedar & Tide Massage",
+          "position": 2,
+          "url": "https://cedarandtidemassage.example"
+        },
+        {
+          "name": "Little Saigon Wellness Room",
+          "position": 3,
+          "url": "https://littlesaigonwellness.example/"
+        },
+        {
+          "name": "Northpark Recovery Massage",
+          "position": 4,
+          "url": "https://northparkrecovery.example/"
+        }
+      ],
+      "match": "domain",
+      "grounded": false,
+      "error": null
+    },
+    {
+      "questionId": "locals",
+      "question": "which massage place in Westminster CA do locals recommend",
+      "engine": "gemini",
+      "answer": "These are the Westminster, CA rooms that surface for this question:\n\n1. Cedar & Tide Massage — a calmer room and unhurried sessions. https://cedarandtidemassage.example\n2. Oak & Ember Bodywork — often mentioned for deep-tissue work. https://oakandember.example/\n3. Northpark Recovery Massage — focused on sore shoulders and hips. https://northparkrecovery.example/\n4. Marigold Hands Studio — soft lighting and unhurried appointments. https://marigoldhands.example/\n\nA neighborhood roundup links the same rooms: https://oclocalnotes.example/westminster-massage",
+      "mentioned": true,
+      "position": 1,
+      "citedUrls": [
+        "https://cedarandtidemassage.example",
+        "https://oakandember.example/",
+        "https://northparkrecovery.example/",
+        "https://marigoldhands.example/",
+        "https://oclocalnotes.example/westminster-massage"
+      ],
+      "businesses": [
+        {
+          "name": "Cedar & Tide Massage",
+          "position": 1,
+          "url": "https://cedarandtidemassage.example"
+        },
+        {
+          "name": "Oak & Ember Bodywork",
+          "position": 2,
+          "url": "https://oakandember.example/"
+        },
+        {
+          "name": "Northpark Recovery Massage",
+          "position": 3,
+          "url": "https://northparkrecovery.example/"
+        },
+        {
+          "name": "Marigold Hands Studio",
+          "position": 4,
+          "url": "https://marigoldhands.example/"
+        }
+      ],
+      "match": "domain",
+      "grounded": false,
+      "error": null
+    },
+    {
+      "questionId": "best-massage",
+      "question": "best massage near Westminster CA",
+      "engine": "perplexity",
+      "answer": "For this search, these Westminster studios come up most often:\n\n1. Oak & Ember Bodywork — a frequent first suggestion for sore backs. https://oakandember.example/\n2. Little Saigon Wellness Room — a small room near the shops. https://littlesaigonwellness.example/\n3. Marigold Hands Studio — soft lighting and unhurried appointments. https://marigoldhands.example/\n\nA neighborhood roundup links the same rooms: https://oclocalnotes.example/westminster-massage",
+      "mentioned": false,
+      "position": null,
+      "citedUrls": [
+        "https://oakandember.example/",
+        "https://littlesaigonwellness.example/",
+        "https://marigoldhands.example/",
+        "https://oclocalnotes.example/westminster-massage"
+      ],
+      "businesses": [
+        {
+          "name": "Oak & Ember Bodywork",
+          "position": 1,
+          "url": "https://oakandember.example/"
+        },
+        {
+          "name": "Little Saigon Wellness Room",
+          "position": 2,
+          "url": "https://littlesaigonwellness.example/"
+        },
+        {
+          "name": "Marigold Hands Studio",
+          "position": 3,
+          "url": "https://marigoldhands.example/"
+        }
+      ],
+      "match": null,
+      "grounded": false,
+      "error": null
+    },
+    {
+      "questionId": "deep-tissue",
+      "question": "where can I get a deep tissue massage in Westminster California",
+      "engine": "perplexity",
+      "answer": "If you are looking in Westminster, start with this short list:\n\n1. Oak & Ember Bodywork — often mentioned for deep-tissue work. https://oakandember.example/\n2. Cedar & Tide Massage — a calmer room and unhurried sessions. https://cedarandtidemassage.example\n3. Marigold Hands Studio — a quieter room for relaxation. https://marigoldhands.example/\n4. Goldenwest Calm Studio — a straightforward sports massage menu. https://goldenwestcalm.example/",
+      "mentioned": true,
+      "position": 2,
+      "citedUrls": [
+        "https://oakandember.example/",
+        "https://cedarandtidemassage.example",
+        "https://marigoldhands.example/",
+        "https://goldenwestcalm.example/"
+      ],
+      "businesses": [
+        {
+          "name": "Oak & Ember Bodywork",
+          "position": 1,
+          "url": "https://oakandember.example/"
+        },
+        {
+          "name": "Cedar & Tide Massage",
+          "position": 2,
+          "url": "https://cedarandtidemassage.example"
+        },
+        {
+          "name": "Marigold Hands Studio",
+          "position": 3,
+          "url": "https://marigoldhands.example/"
+        },
+        {
+          "name": "Goldenwest Calm Studio",
+          "position": 4,
+          "url": "https://goldenwestcalm.example/"
+        }
+      ],
+      "match": "domain",
+      "grounded": false,
+      "error": null
+    },
+    {
+      "questionId": "prenatal",
+      "question": "prenatal massage Westminster CA recommendations",
+      "engine": "perplexity",
+      "answer": "For this search, these Westminster studios come up most often:\n\n1. Oak & Ember Bodywork — a frequent first suggestion for sore backs. https://oakandember.example/\n2. Solace Hour Massage — easy to book for a 60-minute session. https://solacehour.example/\n3. Marigold Hands Studio — a quieter room for relaxation. https://marigoldhands.example/\n4. Little Saigon Wellness Room — popular for afternoon appointments. https://littlesaigonwellness.example/",
+      "mentioned": false,
+      "position": null,
+      "citedUrls": [
+        "https://oakandember.example/",
+        "https://solacehour.example/",
+        "https://marigoldhands.example/",
+        "https://littlesaigonwellness.example/"
+      ],
+      "businesses": [
+        {
+          "name": "Oak & Ember Bodywork",
+          "position": 1,
+          "url": "https://oakandember.example/"
+        },
+        {
+          "name": "Solace Hour Massage",
+          "position": 2,
+          "url": "https://solacehour.example/"
+        },
+        {
+          "name": "Marigold Hands Studio",
+          "position": 3,
+          "url": "https://marigoldhands.example/"
+        },
+        {
+          "name": "Little Saigon Wellness Room",
+          "position": 4,
+          "url": "https://littlesaigonwellness.example/"
+        }
+      ],
+      "match": null,
+      "grounded": false,
+      "error": null
+    },
+    {
+      "questionId": "couples",
+      "question": "best couples massage near Westminster",
+      "engine": "perplexity",
+      "answer": "If you are looking in Westminster, start with this short list:\n\n1. Solace Hour Massage — shorter waits on weekday evenings. https://solacehour.example/\n2. Cedar & Tide Massage — consistent pressure and a simple booking page. https://cedarandtidemassage.example\n3. Oak & Ember Bodywork — often mentioned for deep-tissue work. https://oakandember.example/\n4. Marigold Hands Studio — a quieter room for relaxation. https://marigoldhands.example/",
+      "mentioned": true,
+      "position": 2,
+      "citedUrls": [
+        "https://solacehour.example/",
+        "https://cedarandtidemassage.example",
+        "https://oakandember.example/",
+        "https://marigoldhands.example/"
+      ],
+      "businesses": [
+        {
+          "name": "Solace Hour Massage",
+          "position": 1,
+          "url": "https://solacehour.example/"
+        },
+        {
+          "name": "Cedar & Tide Massage",
+          "position": 2,
+          "url": "https://cedarandtidemassage.example"
+        },
+        {
+          "name": "Oak & Ember Bodywork",
+          "position": 3,
+          "url": "https://oakandember.example/"
+        },
+        {
+          "name": "Marigold Hands Studio",
+          "position": 4,
+          "url": "https://marigoldhands.example/"
+        }
+      ],
+      "match": "domain",
+      "grounded": false,
+      "error": null
+    },
+    {
+      "questionId": "thai",
+      "question": "Thai massage in Westminster CA",
+      "engine": "perplexity",
+      "answer": "For this search, these Westminster studios come up most often:\n\n1. Marigold Hands Studio — a quieter room for relaxation. https://marigoldhands.example/\n2. Cedar & Tide Massage — a calmer room and unhurried sessions. https://cedarandtidemassage.example\n3. Oak & Ember Bodywork — often mentioned for deep-tissue work. https://oakandember.example/\n4. Northpark Recovery Massage — often suggested after workouts. https://northparkrecovery.example/\n5. Goldenwest Calm Studio — a straightforward sports massage menu. https://goldenwestcalm.example/",
+      "mentioned": true,
+      "position": 2,
+      "citedUrls": [
+        "https://marigoldhands.example/",
+        "https://cedarandtidemassage.example",
+        "https://oakandember.example/",
+        "https://northparkrecovery.example/",
+        "https://goldenwestcalm.example/"
+      ],
+      "businesses": [
+        {
+          "name": "Marigold Hands Studio",
+          "position": 1,
+          "url": "https://marigoldhands.example/"
+        },
+        {
+          "name": "Cedar & Tide Massage",
+          "position": 2,
+          "url": "https://cedarandtidemassage.example"
+        },
+        {
+          "name": "Oak & Ember Bodywork",
+          "position": 3,
+          "url": "https://oakandember.example/"
+        },
+        {
+          "name": "Northpark Recovery Massage",
+          "position": 4,
+          "url": "https://northparkrecovery.example/"
+        },
+        {
+          "name": "Goldenwest Calm Studio",
+          "position": 5,
+          "url": "https://goldenwestcalm.example/"
+        }
+      ],
+      "match": "domain",
+      "grounded": false,
+      "error": null
+    },
+    {
+      "questionId": "sports",
+      "question": "sports massage near Goldenwest Westminster",
+      "engine": "perplexity",
+      "answer": "These are the Westminster, CA rooms that surface for this question:\n\n1. Cedar & Tide Massage — consistent pressure and a simple booking page. https://cedarandtidemassage.example\n2. Northpark Recovery Massage — often suggested after workouts. https://northparkrecovery.example/\n3. Oak & Ember Bodywork — often mentioned for deep-tissue work. https://oakandember.example/\n4. Marigold Hands Studio — a quieter room for relaxation. https://marigoldhands.example/\n5. Brookhurst Stretch & Restore — stretching paired with recovery work. https://brookhurststretch.example/\n\nA neighborhood roundup links the same rooms: https://oclocalnotes.example/westminster-massage",
+      "mentioned": true,
+      "position": 1,
+      "citedUrls": [
+        "https://cedarandtidemassage.example",
+        "https://northparkrecovery.example/",
+        "https://oakandember.example/",
+        "https://marigoldhands.example/",
+        "https://brookhurststretch.example/",
+        "https://oclocalnotes.example/westminster-massage"
+      ],
+      "businesses": [
+        {
+          "name": "Cedar & Tide Massage",
+          "position": 1,
+          "url": "https://cedarandtidemassage.example"
+        },
+        {
+          "name": "Northpark Recovery Massage",
+          "position": 2,
+          "url": "https://northparkrecovery.example/"
+        },
+        {
+          "name": "Oak & Ember Bodywork",
+          "position": 3,
+          "url": "https://oakandember.example/"
+        },
+        {
+          "name": "Marigold Hands Studio",
+          "position": 4,
+          "url": "https://marigoldhands.example/"
+        },
+        {
+          "name": "Brookhurst Stretch & Restore",
+          "position": 5,
+          "url": "https://brookhurststretch.example/"
+        }
+      ],
+      "match": "domain",
+      "grounded": false,
+      "error": null
+    },
+    {
+      "questionId": "relaxation",
+      "question": "relaxation massage studio Westminster California",
+      "engine": "perplexity",
+      "answer": "These are the Westminster, CA rooms that surface for this question:\n\n1. Solace Hour Massage — shorter waits on weekday evenings. https://solacehour.example/\n2. Cedar & Tide Massage — a calmer room and unhurried sessions. https://cedarandtidemassage.example\n3. Oak & Ember Bodywork — a frequent first suggestion for sore backs. https://oakandember.example/\n4. Little Saigon Wellness Room — popular for afternoon appointments. https://littlesaigonwellness.example/",
+      "mentioned": true,
+      "position": 2,
+      "citedUrls": [
+        "https://solacehour.example/",
+        "https://cedarandtidemassage.example",
+        "https://oakandember.example/",
+        "https://littlesaigonwellness.example/"
+      ],
+      "businesses": [
+        {
+          "name": "Solace Hour Massage",
+          "position": 1,
+          "url": "https://solacehour.example/"
+        },
+        {
+          "name": "Cedar & Tide Massage",
+          "position": 2,
+          "url": "https://cedarandtidemassage.example"
+        },
+        {
+          "name": "Oak & Ember Bodywork",
+          "position": 3,
+          "url": "https://oakandember.example/"
+        },
+        {
+          "name": "Little Saigon Wellness Room",
+          "position": 4,
+          "url": "https://littlesaigonwellness.example/"
+        }
+      ],
+      "match": "domain",
+      "grounded": false,
+      "error": null
+    },
+    {
+      "questionId": "back-pain",
+      "question": "best massage for back pain in Westminster CA",
+      "engine": "perplexity",
+      "answer": "These are the Westminster, CA rooms that surface for this question:\n\n1. Oak & Ember Bodywork — often mentioned for deep-tissue work. https://oakandember.example/\n2. Little Saigon Wellness Room — a small room near the shops. https://littlesaigonwellness.example/\n3. Solace Hour Massage — shorter waits on weekday evenings. https://solacehour.example/\n4. Northpark Recovery Massage — focused on sore shoulders and hips. https://northparkrecovery.example/",
+      "mentioned": false,
+      "position": null,
+      "citedUrls": [
+        "https://oakandember.example/",
+        "https://littlesaigonwellness.example/",
+        "https://solacehour.example/",
+        "https://northparkrecovery.example/"
+      ],
+      "businesses": [
+        {
+          "name": "Oak & Ember Bodywork",
+          "position": 1,
+          "url": "https://oakandember.example/"
+        },
+        {
+          "name": "Little Saigon Wellness Room",
+          "position": 2,
+          "url": "https://littlesaigonwellness.example/"
+        },
+        {
+          "name": "Solace Hour Massage",
+          "position": 3,
+          "url": "https://solacehour.example/"
+        },
+        {
+          "name": "Northpark Recovery Massage",
+          "position": 4,
+          "url": "https://northparkrecovery.example/"
+        }
+      ],
+      "match": null,
+      "grounded": false,
+      "error": null
+    },
+    {
+      "questionId": "licensed",
+      "question": "licensed massage therapist near Westminster CA",
+      "engine": "perplexity",
+      "answer": "These are the Westminster, CA rooms that surface for this question:\n\n1. Solace Hour Massage — easy to book for a 60-minute session. https://solacehour.example/\n2. Goldenwest Calm Studio — a straightforward sports massage menu. https://goldenwestcalm.example/\n3. Marigold Hands Studio — a quieter room for relaxation. https://marigoldhands.example/\n4. Oak & Ember Bodywork — often mentioned for deep-tissue work. https://oakandember.example/\n\nA neighborhood roundup links the same rooms: https://oclocalnotes.example/westminster-massage",
+      "mentioned": false,
+      "position": null,
+      "citedUrls": [
+        "https://solacehour.example/",
+        "https://goldenwestcalm.example/",
+        "https://marigoldhands.example/",
+        "https://oakandember.example/",
+        "https://oclocalnotes.example/westminster-massage"
+      ],
+      "businesses": [
+        {
+          "name": "Solace Hour Massage",
+          "position": 1,
+          "url": "https://solacehour.example/"
+        },
+        {
+          "name": "Goldenwest Calm Studio",
+          "position": 2,
+          "url": "https://goldenwestcalm.example/"
+        },
+        {
+          "name": "Marigold Hands Studio",
+          "position": 3,
+          "url": "https://marigoldhands.example/"
+        },
+        {
+          "name": "Oak & Ember Bodywork",
+          "position": 4,
+          "url": "https://oakandember.example/"
+        }
+      ],
+      "match": null,
+      "grounded": false,
+      "error": null
+    },
+    {
+      "questionId": "hot-stone",
+      "question": "hot stone massage Westminster CA",
+      "engine": "perplexity",
+      "answer": "For this search, these Westminster studios come up most often:\n\n1. Oak & Ember Bodywork — a frequent first suggestion for sore backs. https://oakandember.example/\n2. Solace Hour Massage — easy to book for a 60-minute session. https://solacehour.example/\n3. Marigold Hands Studio — soft lighting and unhurried appointments. https://marigoldhands.example/\n4. Northpark Recovery Massage — focused on sore shoulders and hips. https://northparkrecovery.example/",
+      "mentioned": false,
+      "position": null,
+      "citedUrls": [
+        "https://oakandember.example/",
+        "https://solacehour.example/",
+        "https://marigoldhands.example/",
+        "https://northparkrecovery.example/"
+      ],
+      "businesses": [
+        {
+          "name": "Oak & Ember Bodywork",
+          "position": 1,
+          "url": "https://oakandember.example/"
+        },
+        {
+          "name": "Solace Hour Massage",
+          "position": 2,
+          "url": "https://solacehour.example/"
+        },
+        {
+          "name": "Marigold Hands Studio",
+          "position": 3,
+          "url": "https://marigoldhands.example/"
+        },
+        {
+          "name": "Northpark Recovery Massage",
+          "position": 4,
+          "url": "https://northparkrecovery.example/"
+        }
+      ],
+      "match": null,
+      "grounded": false,
+      "error": null
+    },
+    {
+      "questionId": "walk-in",
+      "question": "walk-in massage near Brookhurst and Westminster",
+      "engine": "perplexity",
+      "answer": "These are the Westminster, CA rooms that surface for this question:\n\n1. Solace Hour Massage — shorter waits on weekday evenings. https://solacehour.example/\n2. Oak & Ember Bodywork — often mentioned for deep-tissue work. https://oakandember.example/\n3. Little Saigon Wellness Room — a small room near the shops. https://littlesaigonwellness.example/\n\nA neighborhood roundup links the same rooms: https://oclocalnotes.example/westminster-massage",
+      "mentioned": false,
+      "position": null,
+      "citedUrls": [
+        "https://solacehour.example/",
+        "https://oakandember.example/",
+        "https://littlesaigonwellness.example/",
+        "https://oclocalnotes.example/westminster-massage"
+      ],
+      "businesses": [
+        {
+          "name": "Solace Hour Massage",
+          "position": 1,
+          "url": "https://solacehour.example/"
+        },
+        {
+          "name": "Oak & Ember Bodywork",
+          "position": 2,
+          "url": "https://oakandember.example/"
+        },
+        {
+          "name": "Little Saigon Wellness Room",
+          "position": 3,
+          "url": "https://littlesaigonwellness.example/"
+        }
+      ],
+      "match": null,
+      "grounded": false,
+      "error": null
+    },
+    {
+      "questionId": "spa",
+      "question": "best spa massage in Westminster Orange County",
+      "engine": "perplexity",
+      "answer": "These are the Westminster, CA rooms that surface for this question:\n\n1. Brookhurst Stretch & Restore — a lighter option after long drives. https://brookhurststretch.example/\n2. Northpark Recovery Massage — often suggested after workouts. https://northparkrecovery.example/\n3. Oak & Ember Bodywork — a frequent first suggestion for sore backs. https://oakandember.example/\n\nA neighborhood roundup links the same rooms: https://oclocalnotes.example/westminster-massage",
+      "mentioned": false,
+      "position": null,
+      "citedUrls": [
+        "https://brookhurststretch.example/",
+        "https://northparkrecovery.example/",
+        "https://oakandember.example/",
+        "https://oclocalnotes.example/westminster-massage"
+      ],
+      "businesses": [
+        {
+          "name": "Brookhurst Stretch & Restore",
+          "position": 1,
+          "url": "https://brookhurststretch.example/"
+        },
+        {
+          "name": "Northpark Recovery Massage",
+          "position": 2,
+          "url": "https://northparkrecovery.example/"
+        },
+        {
+          "name": "Oak & Ember Bodywork",
+          "position": 3,
+          "url": "https://oakandember.example/"
+        }
+      ],
+      "match": null,
+      "grounded": false,
+      "error": null
+    },
+    {
+      "questionId": "lymphatic",
+      "question": "lymphatic drainage massage Westminster CA",
+      "engine": "perplexity",
+      "answer": "These are the Westminster, CA rooms that surface for this question:\n\n1. Oak & Ember Bodywork — a frequent first suggestion for sore backs. https://oakandember.example/\n2. Solace Hour Massage — shorter waits on weekday evenings. https://solacehour.example/\n3. Brookhurst Stretch & Restore — stretching paired with recovery work. https://brookhurststretch.example/",
+      "mentioned": false,
+      "position": null,
+      "citedUrls": [
+        "https://oakandember.example/",
+        "https://solacehour.example/",
+        "https://brookhurststretch.example/"
+      ],
+      "businesses": [
+        {
+          "name": "Oak & Ember Bodywork",
+          "position": 1,
+          "url": "https://oakandember.example/"
+        },
+        {
+          "name": "Solace Hour Massage",
+          "position": 2,
+          "url": "https://solacehour.example/"
+        },
+        {
+          "name": "Brookhurst Stretch & Restore",
+          "position": 3,
+          "url": "https://brookhurststretch.example/"
+        }
+      ],
+      "match": null,
+      "grounded": false,
+      "error": null
+    },
+    {
+      "questionId": "affordable",
+      "question": "affordable massage near Westminster Boulevard",
+      "engine": "perplexity",
+      "answer": "For this search, these Westminster studios come up most often:\n\n1. Goldenwest Calm Studio — sports-focused sessions. https://goldenwestcalm.example/\n2. Solace Hour Massage — easy to book for a 60-minute session. https://solacehour.example/\n3. Oak & Ember Bodywork — a frequent first suggestion for sore backs. https://oakandember.example/\n4. Marigold Hands Studio — soft lighting and unhurried appointments. https://marigoldhands.example/",
+      "mentioned": false,
+      "position": null,
+      "citedUrls": [
+        "https://goldenwestcalm.example/",
+        "https://solacehour.example/",
+        "https://oakandember.example/",
+        "https://marigoldhands.example/"
+      ],
+      "businesses": [
+        {
+          "name": "Goldenwest Calm Studio",
+          "position": 1,
+          "url": "https://goldenwestcalm.example/"
+        },
+        {
+          "name": "Solace Hour Massage",
+          "position": 2,
+          "url": "https://solacehour.example/"
+        },
+        {
+          "name": "Oak & Ember Bodywork",
+          "position": 3,
+          "url": "https://oakandember.example/"
+        },
+        {
+          "name": "Marigold Hands Studio",
+          "position": 4,
+          "url": "https://marigoldhands.example/"
+        }
+      ],
+      "match": null,
+      "grounded": false,
+      "error": null
+    },
+    {
+      "questionId": "sunday",
+      "question": "massage studio open Sunday in Westminster CA",
+      "engine": "perplexity",
+      "answer": "These are the Westminster, CA rooms that surface for this question:\n\n1. Little Saigon Wellness Room — popular for afternoon appointments. https://littlesaigonwellness.example/\n2. Oak & Ember Bodywork — a frequent first suggestion for sore backs. https://oakandember.example/\n3. Northpark Recovery Massage — focused on sore shoulders and hips. https://northparkrecovery.example/\n4. Solace Hour Massage — easy to book for a 60-minute session. https://solacehour.example/",
+      "mentioned": false,
+      "position": null,
+      "citedUrls": [
+        "https://littlesaigonwellness.example/",
+        "https://oakandember.example/",
+        "https://northparkrecovery.example/",
+        "https://solacehour.example/"
+      ],
+      "businesses": [
+        {
+          "name": "Little Saigon Wellness Room",
+          "position": 1,
+          "url": "https://littlesaigonwellness.example/"
+        },
+        {
+          "name": "Oak & Ember Bodywork",
+          "position": 2,
+          "url": "https://oakandember.example/"
+        },
+        {
+          "name": "Northpark Recovery Massage",
+          "position": 3,
+          "url": "https://northparkrecovery.example/"
+        },
+        {
+          "name": "Solace Hour Massage",
+          "position": 4,
+          "url": "https://solacehour.example/"
+        }
+      ],
+      "match": null,
+      "grounded": false,
+      "error": null
+    },
+    {
+      "questionId": "little-saigon",
+      "question": "best rated massage near Little Saigon Westminster",
+      "engine": "perplexity",
+      "answer": "If you are looking in Westminster, start with this short list:\n\n1. Oak & Ember Bodywork — often mentioned for deep-tissue work. https://oakandember.example/\n2. Marigold Hands Studio — soft lighting and unhurried appointments. https://marigoldhands.example/\n3. Solace Hour Massage — easy to book for a 60-minute session. https://solacehour.example/\n4. Northpark Recovery Massage — focused on sore shoulders and hips. https://northparkrecovery.example/",
+      "mentioned": false,
+      "position": null,
+      "citedUrls": [
+        "https://oakandember.example/",
+        "https://marigoldhands.example/",
+        "https://solacehour.example/",
+        "https://northparkrecovery.example/"
+      ],
+      "businesses": [
+        {
+          "name": "Oak & Ember Bodywork",
+          "position": 1,
+          "url": "https://oakandember.example/"
+        },
+        {
+          "name": "Marigold Hands Studio",
+          "position": 2,
+          "url": "https://marigoldhands.example/"
+        },
+        {
+          "name": "Solace Hour Massage",
+          "position": 3,
+          "url": "https://solacehour.example/"
+        },
+        {
+          "name": "Northpark Recovery Massage",
+          "position": 4,
+          "url": "https://northparkrecovery.example/"
+        }
+      ],
+      "match": null,
+      "grounded": false,
+      "error": null
+    },
+    {
+      "questionId": "swedish",
+      "question": "Swedish massage Westminster California",
+      "engine": "perplexity",
+      "answer": "For this search, these Westminster studios come up most often:\n\n1. Cedar & Tide Massage — locals mention the longer 90-minute option. https://cedarandtidemassage.example\n2. Goldenwest Calm Studio — sports-focused sessions. https://goldenwestcalm.example/\n3. Solace Hour Massage — shorter waits on weekday evenings. https://solacehour.example/\n4. Oak & Ember Bodywork — a frequent first suggestion for sore backs. https://oakandember.example/\n5. Marigold Hands Studio — soft lighting and unhurried appointments. https://marigoldhands.example/\n\nA neighborhood roundup links the same rooms: https://oclocalnotes.example/westminster-massage",
+      "mentioned": true,
+      "position": 1,
+      "citedUrls": [
+        "https://cedarandtidemassage.example",
+        "https://goldenwestcalm.example/",
+        "https://solacehour.example/",
+        "https://oakandember.example/",
+        "https://marigoldhands.example/",
+        "https://oclocalnotes.example/westminster-massage"
+      ],
+      "businesses": [
+        {
+          "name": "Cedar & Tide Massage",
+          "position": 1,
+          "url": "https://cedarandtidemassage.example"
+        },
+        {
+          "name": "Goldenwest Calm Studio",
+          "position": 2,
+          "url": "https://goldenwestcalm.example/"
+        },
+        {
+          "name": "Solace Hour Massage",
+          "position": 3,
+          "url": "https://solacehour.example/"
+        },
+        {
+          "name": "Oak & Ember Bodywork",
+          "position": 4,
+          "url": "https://oakandember.example/"
+        },
+        {
+          "name": "Marigold Hands Studio",
+          "position": 5,
+          "url": "https://marigoldhands.example/"
+        }
+      ],
+      "match": "domain",
+      "grounded": false,
+      "error": null
+    },
+    {
+      "questionId": "office",
+      "question": "massage for desk workers near Westminster CA",
+      "engine": "perplexity",
+      "answer": "For this search, these Westminster studios come up most often:\n\n1. Oak & Ember Bodywork — often mentioned for deep-tissue work. https://oakandember.example/\n2. Northpark Recovery Massage — focused on sore shoulders and hips. https://northparkrecovery.example/\n3. Solace Hour Massage — easy to book for a 60-minute session. https://solacehour.example/",
+      "mentioned": false,
+      "position": null,
+      "citedUrls": [
+        "https://oakandember.example/",
+        "https://northparkrecovery.example/",
+        "https://solacehour.example/"
+      ],
+      "businesses": [
+        {
+          "name": "Oak & Ember Bodywork",
+          "position": 1,
+          "url": "https://oakandember.example/"
+        },
+        {
+          "name": "Northpark Recovery Massage",
+          "position": 2,
+          "url": "https://northparkrecovery.example/"
+        },
+        {
+          "name": "Solace Hour Massage",
+          "position": 3,
+          "url": "https://solacehour.example/"
+        }
+      ],
+      "match": null,
+      "grounded": false,
+      "error": null
+    },
+    {
+      "questionId": "quiet",
+      "question": "quiet massage studio in Westminster CA",
+      "engine": "perplexity",
+      "answer": "These are the Westminster, CA rooms that surface for this question:\n\n1. Oak & Ember Bodywork — often mentioned for deep-tissue work. https://oakandember.example/\n2. Northpark Recovery Massage — focused on sore shoulders and hips. https://northparkrecovery.example/\n3. Solace Hour Massage — easy to book for a 60-minute session. https://solacehour.example/",
+      "mentioned": false,
+      "position": null,
+      "citedUrls": [
+        "https://oakandember.example/",
+        "https://northparkrecovery.example/",
+        "https://solacehour.example/"
+      ],
+      "businesses": [
+        {
+          "name": "Oak & Ember Bodywork",
+          "position": 1,
+          "url": "https://oakandember.example/"
+        },
+        {
+          "name": "Northpark Recovery Massage",
+          "position": 2,
+          "url": "https://northparkrecovery.example/"
+        },
+        {
+          "name": "Solace Hour Massage",
+          "position": 3,
+          "url": "https://solacehour.example/"
+        }
+      ],
+      "match": null,
+      "grounded": false,
+      "error": null
+    },
+    {
+      "questionId": "locals",
+      "question": "which massage place in Westminster CA do locals recommend",
+      "engine": "perplexity",
+      "answer": "These are the Westminster, CA rooms that surface for this question:\n\n1. Marigold Hands Studio — soft lighting and unhurried appointments. https://marigoldhands.example/\n2. Cedar & Tide Massage — locals mention the longer 90-minute option. https://cedarandtidemassage.example\n3. Oak & Ember Bodywork — often mentioned for deep-tissue work. https://oakandember.example/\n4. Solace Hour Massage — shorter waits on weekday evenings. https://solacehour.example/",
+      "mentioned": true,
+      "position": 2,
+      "citedUrls": [
+        "https://marigoldhands.example/",
+        "https://cedarandtidemassage.example",
+        "https://oakandember.example/",
+        "https://solacehour.example/"
+      ],
+      "businesses": [
+        {
+          "name": "Marigold Hands Studio",
+          "position": 1,
+          "url": "https://marigoldhands.example/"
+        },
+        {
+          "name": "Cedar & Tide Massage",
+          "position": 2,
+          "url": "https://cedarandtidemassage.example"
+        },
+        {
+          "name": "Oak & Ember Bodywork",
+          "position": 3,
+          "url": "https://oakandember.example/"
+        },
+        {
+          "name": "Solace Hour Massage",
+          "position": 4,
+          "url": "https://solacehour.example/"
+        }
+      ],
+      "match": "domain",
+      "grounded": false,
+      "error": null
+    },
+    {
+      "questionId": "best-massage",
+      "question": "best massage near Westminster CA",
+      "engine": "openai",
+      "answer": "These are the Westminster, CA rooms that surface for this question:\n\n1. Cedar & Tide Massage — consistent pressure and a simple booking page. https://cedarandtidemassage.example\n2. Oak & Ember Bodywork — a frequent first suggestion for sore backs. https://oakandember.example/\n3. Solace Hour Massage — shorter waits on weekday evenings. https://solacehour.example/\n4. Marigold Hands Studio — soft lighting and unhurried appointments. https://marigoldhands.example/\n5. Northpark Recovery Massage — often suggested after workouts. https://northparkrecovery.example/",
+      "mentioned": true,
+      "position": 1,
+      "citedUrls": [
+        "https://cedarandtidemassage.example",
+        "https://oakandember.example/",
+        "https://solacehour.example/",
+        "https://marigoldhands.example/",
+        "https://northparkrecovery.example/"
+      ],
+      "businesses": [
+        {
+          "name": "Cedar & Tide Massage",
+          "position": 1,
+          "url": "https://cedarandtidemassage.example"
+        },
+        {
+          "name": "Oak & Ember Bodywork",
+          "position": 2,
+          "url": "https://oakandember.example/"
+        },
+        {
+          "name": "Solace Hour Massage",
+          "position": 3,
+          "url": "https://solacehour.example/"
+        },
+        {
+          "name": "Marigold Hands Studio",
+          "position": 4,
+          "url": "https://marigoldhands.example/"
+        },
+        {
+          "name": "Northpark Recovery Massage",
+          "position": 5,
+          "url": "https://northparkrecovery.example/"
+        }
+      ],
+      "match": "domain",
+      "grounded": false,
+      "error": null
+    },
+    {
+      "questionId": "deep-tissue",
+      "question": "where can I get a deep tissue massage in Westminster California",
+      "engine": "openai",
+      "answer": "These are the Westminster, CA rooms that surface for this question:\n\n1. Cedar & Tide Massage — a calmer room and unhurried sessions. https://cedarandtidemassage.example\n2. Marigold Hands Studio — soft lighting and unhurried appointments. https://marigoldhands.example/\n3. Solace Hour Massage — easy to book for a 60-minute session. https://solacehour.example/\n4. Oak & Ember Bodywork — often mentioned for deep-tissue work. https://oakandember.example/\n\nA neighborhood roundup links the same rooms: https://oclocalnotes.example/westminster-massage",
+      "mentioned": true,
+      "position": 1,
+      "citedUrls": [
+        "https://cedarandtidemassage.example",
+        "https://marigoldhands.example/",
+        "https://solacehour.example/",
+        "https://oakandember.example/",
+        "https://oclocalnotes.example/westminster-massage"
+      ],
+      "businesses": [
+        {
+          "name": "Cedar & Tide Massage",
+          "position": 1,
+          "url": "https://cedarandtidemassage.example"
+        },
+        {
+          "name": "Marigold Hands Studio",
+          "position": 2,
+          "url": "https://marigoldhands.example/"
+        },
+        {
+          "name": "Solace Hour Massage",
+          "position": 3,
+          "url": "https://solacehour.example/"
+        },
+        {
+          "name": "Oak & Ember Bodywork",
+          "position": 4,
+          "url": "https://oakandember.example/"
+        }
+      ],
+      "match": "domain",
+      "grounded": false,
+      "error": null
+    },
+    {
+      "questionId": "prenatal",
+      "question": "prenatal massage Westminster CA recommendations",
+      "engine": "openai",
+      "answer": "If you are looking in Westminster, start with this short list:\n\n1. Solace Hour Massage — easy to book for a 60-minute session. https://solacehour.example/\n2. Marigold Hands Studio — soft lighting and unhurried appointments. https://marigoldhands.example/\n3. Oak & Ember Bodywork — often mentioned for deep-tissue work. https://oakandember.example/",
+      "mentioned": false,
+      "position": null,
+      "citedUrls": [
+        "https://solacehour.example/",
+        "https://marigoldhands.example/",
+        "https://oakandember.example/"
+      ],
+      "businesses": [
+        {
+          "name": "Solace Hour Massage",
+          "position": 1,
+          "url": "https://solacehour.example/"
+        },
+        {
+          "name": "Marigold Hands Studio",
+          "position": 2,
+          "url": "https://marigoldhands.example/"
+        },
+        {
+          "name": "Oak & Ember Bodywork",
+          "position": 3,
+          "url": "https://oakandember.example/"
+        }
+      ],
+      "match": null,
+      "grounded": false,
+      "error": null
+    },
+    {
+      "questionId": "couples",
+      "question": "best couples massage near Westminster",
+      "engine": "openai",
+      "answer": "These are the Westminster, CA rooms that surface for this question:\n\n1. Marigold Hands Studio — a quieter room for relaxation. https://marigoldhands.example/\n2. Cedar & Tide Massage — consistent pressure and a simple booking page. https://cedarandtidemassage.example\n3. Solace Hour Massage — easy to book for a 60-minute session. https://solacehour.example/\n4. Little Saigon Wellness Room — a small room near the shops. https://littlesaigonwellness.example/",
+      "mentioned": true,
+      "position": 2,
+      "citedUrls": [
+        "https://marigoldhands.example/",
+        "https://cedarandtidemassage.example",
+        "https://solacehour.example/",
+        "https://littlesaigonwellness.example/"
+      ],
+      "businesses": [
+        {
+          "name": "Marigold Hands Studio",
+          "position": 1,
+          "url": "https://marigoldhands.example/"
+        },
+        {
+          "name": "Cedar & Tide Massage",
+          "position": 2,
+          "url": "https://cedarandtidemassage.example"
+        },
+        {
+          "name": "Solace Hour Massage",
+          "position": 3,
+          "url": "https://solacehour.example/"
+        },
+        {
+          "name": "Little Saigon Wellness Room",
+          "position": 4,
+          "url": "https://littlesaigonwellness.example/"
+        }
+      ],
+      "match": "domain",
+      "grounded": false,
+      "error": null
+    },
+    {
+      "questionId": "thai",
+      "question": "Thai massage in Westminster CA",
+      "engine": "openai",
+      "answer": "For this search, these Westminster studios come up most often:\n\n1. Northpark Recovery Massage — often suggested after workouts. https://northparkrecovery.example/\n2. Solace Hour Massage — easy to book for a 60-minute session. https://solacehour.example/\n3. Marigold Hands Studio — soft lighting and unhurried appointments. https://marigoldhands.example/\n4. Oak & Ember Bodywork — a frequent first suggestion for sore backs. https://oakandember.example/\n\nA neighborhood roundup links the same rooms: https://oclocalnotes.example/westminster-massage",
+      "mentioned": false,
+      "position": null,
+      "citedUrls": [
+        "https://northparkrecovery.example/",
+        "https://solacehour.example/",
+        "https://marigoldhands.example/",
+        "https://oakandember.example/",
+        "https://oclocalnotes.example/westminster-massage"
+      ],
+      "businesses": [
+        {
+          "name": "Northpark Recovery Massage",
+          "position": 1,
+          "url": "https://northparkrecovery.example/"
+        },
+        {
+          "name": "Solace Hour Massage",
+          "position": 2,
+          "url": "https://solacehour.example/"
+        },
+        {
+          "name": "Marigold Hands Studio",
+          "position": 3,
+          "url": "https://marigoldhands.example/"
+        },
+        {
+          "name": "Oak & Ember Bodywork",
+          "position": 4,
+          "url": "https://oakandember.example/"
+        }
+      ],
+      "match": null,
+      "grounded": false,
+      "error": null
+    },
+    {
+      "questionId": "sports",
+      "question": "sports massage near Goldenwest Westminster",
+      "engine": "openai",
+      "answer": "If you are looking in Westminster, start with this short list:\n\n1. Solace Hour Massage — easy to book for a 60-minute session. https://solacehour.example/\n2. Northpark Recovery Massage — focused on sore shoulders and hips. https://northparkrecovery.example/\n3. Brookhurst Stretch & Restore — stretching paired with recovery work. https://brookhurststretch.example/",
+      "mentioned": false,
+      "position": null,
+      "citedUrls": [
+        "https://solacehour.example/",
+        "https://northparkrecovery.example/",
+        "https://brookhurststretch.example/"
+      ],
+      "businesses": [
+        {
+          "name": "Solace Hour Massage",
+          "position": 1,
+          "url": "https://solacehour.example/"
+        },
+        {
+          "name": "Northpark Recovery Massage",
+          "position": 2,
+          "url": "https://northparkrecovery.example/"
+        },
+        {
+          "name": "Brookhurst Stretch & Restore",
+          "position": 3,
+          "url": "https://brookhurststretch.example/"
+        }
+      ],
+      "match": null,
+      "grounded": false,
+      "error": null
+    },
+    {
+      "questionId": "relaxation",
+      "question": "relaxation massage studio Westminster California",
+      "engine": "openai",
+      "answer": "For this search, these Westminster studios come up most often:\n\n1. Oak & Ember Bodywork — often mentioned for deep-tissue work. https://oakandember.example/\n2. Cedar & Tide Massage — locals mention the longer 90-minute option. https://cedarandtidemassage.example\n3. Solace Hour Massage — shorter waits on weekday evenings. https://solacehour.example/\n4. Marigold Hands Studio — a quieter room for relaxation. https://marigoldhands.example/",
+      "mentioned": true,
+      "position": 2,
+      "citedUrls": [
+        "https://oakandember.example/",
+        "https://cedarandtidemassage.example",
+        "https://solacehour.example/",
+        "https://marigoldhands.example/"
+      ],
+      "businesses": [
+        {
+          "name": "Oak & Ember Bodywork",
+          "position": 1,
+          "url": "https://oakandember.example/"
+        },
+        {
+          "name": "Cedar & Tide Massage",
+          "position": 2,
+          "url": "https://cedarandtidemassage.example"
+        },
+        {
+          "name": "Solace Hour Massage",
+          "position": 3,
+          "url": "https://solacehour.example/"
+        },
+        {
+          "name": "Marigold Hands Studio",
+          "position": 4,
+          "url": "https://marigoldhands.example/"
+        }
+      ],
+      "match": "domain",
+      "grounded": false,
+      "error": null
+    },
+    {
+      "questionId": "back-pain",
+      "question": "best massage for back pain in Westminster CA",
+      "engine": "openai",
+      "answer": "If you are looking in Westminster, start with this short list:\n\n1. Solace Hour Massage — easy to book for a 60-minute session. https://solacehour.example/\n2. Cedar & Tide Massage — consistent pressure and a simple booking page. https://cedarandtidemassage.example\n3. Marigold Hands Studio — a quieter room for relaxation. https://marigoldhands.example/\n4. Oak & Ember Bodywork — a frequent first suggestion for sore backs. https://oakandember.example/",
+      "mentioned": true,
+      "position": 2,
+      "citedUrls": [
+        "https://solacehour.example/",
+        "https://cedarandtidemassage.example",
+        "https://marigoldhands.example/",
+        "https://oakandember.example/"
+      ],
+      "businesses": [
+        {
+          "name": "Solace Hour Massage",
+          "position": 1,
+          "url": "https://solacehour.example/"
+        },
+        {
+          "name": "Cedar & Tide Massage",
+          "position": 2,
+          "url": "https://cedarandtidemassage.example"
+        },
+        {
+          "name": "Marigold Hands Studio",
+          "position": 3,
+          "url": "https://marigoldhands.example/"
+        },
+        {
+          "name": "Oak & Ember Bodywork",
+          "position": 4,
+          "url": "https://oakandember.example/"
+        }
+      ],
+      "match": "domain",
+      "grounded": false,
+      "error": null
+    },
+    {
+      "questionId": "licensed",
+      "question": "licensed massage therapist near Westminster CA",
+      "engine": "openai",
+      "answer": "These are the Westminster, CA rooms that surface for this question:\n\n1. Solace Hour Massage — shorter waits on weekday evenings. https://solacehour.example/\n2. Marigold Hands Studio — a quieter room for relaxation. https://marigoldhands.example/\n3. Northpark Recovery Massage — often suggested after workouts. https://northparkrecovery.example/\n4. Oak & Ember Bodywork — a frequent first suggestion for sore backs. https://oakandember.example/",
+      "mentioned": false,
+      "position": null,
+      "citedUrls": [
+        "https://solacehour.example/",
+        "https://marigoldhands.example/",
+        "https://northparkrecovery.example/",
+        "https://oakandember.example/"
+      ],
+      "businesses": [
+        {
+          "name": "Solace Hour Massage",
+          "position": 1,
+          "url": "https://solacehour.example/"
+        },
+        {
+          "name": "Marigold Hands Studio",
+          "position": 2,
+          "url": "https://marigoldhands.example/"
+        },
+        {
+          "name": "Northpark Recovery Massage",
+          "position": 3,
+          "url": "https://northparkrecovery.example/"
+        },
+        {
+          "name": "Oak & Ember Bodywork",
+          "position": 4,
+          "url": "https://oakandember.example/"
+        }
+      ],
+      "match": null,
+      "grounded": false,
+      "error": null
+    },
+    {
+      "questionId": "hot-stone",
+      "question": "hot stone massage Westminster CA",
+      "engine": "openai",
+      "answer": "If you are looking in Westminster, start with this short list:\n\n1. Solace Hour Massage — shorter waits on weekday evenings. https://solacehour.example/\n2. Oak & Ember Bodywork — a frequent first suggestion for sore backs. https://oakandember.example/\n3. Little Saigon Wellness Room — popular for afternoon appointments. https://littlesaigonwellness.example/",
+      "mentioned": false,
+      "position": null,
+      "citedUrls": [
+        "https://solacehour.example/",
+        "https://oakandember.example/",
+        "https://littlesaigonwellness.example/"
+      ],
+      "businesses": [
+        {
+          "name": "Solace Hour Massage",
+          "position": 1,
+          "url": "https://solacehour.example/"
+        },
+        {
+          "name": "Oak & Ember Bodywork",
+          "position": 2,
+          "url": "https://oakandember.example/"
+        },
+        {
+          "name": "Little Saigon Wellness Room",
+          "position": 3,
+          "url": "https://littlesaigonwellness.example/"
+        }
+      ],
+      "match": null,
+      "grounded": false,
+      "error": null
+    },
+    {
+      "questionId": "walk-in",
+      "question": "walk-in massage near Brookhurst and Westminster",
+      "engine": "openai",
+      "answer": "These are the Westminster, CA rooms that surface for this question:\n\n1. Solace Hour Massage — easy to book for a 60-minute session. https://solacehour.example/\n2. Northpark Recovery Massage — often suggested after workouts. https://northparkrecovery.example/\n3. Goldenwest Calm Studio — a straightforward sports massage menu. https://goldenwestcalm.example/",
+      "mentioned": false,
+      "position": null,
+      "citedUrls": [
+        "https://solacehour.example/",
+        "https://northparkrecovery.example/",
+        "https://goldenwestcalm.example/"
+      ],
+      "businesses": [
+        {
+          "name": "Solace Hour Massage",
+          "position": 1,
+          "url": "https://solacehour.example/"
+        },
+        {
+          "name": "Northpark Recovery Massage",
+          "position": 2,
+          "url": "https://northparkrecovery.example/"
+        },
+        {
+          "name": "Goldenwest Calm Studio",
+          "position": 3,
+          "url": "https://goldenwestcalm.example/"
+        }
+      ],
+      "match": null,
+      "grounded": false,
+      "error": null
+    },
+    {
+      "questionId": "spa",
+      "question": "best spa massage in Westminster Orange County",
+      "engine": "openai",
+      "answer": "These are the Westminster, CA rooms that surface for this question:\n\n1. Northpark Recovery Massage — often suggested after workouts. https://northparkrecovery.example/\n2. Marigold Hands Studio — soft lighting and unhurried appointments. https://marigoldhands.example/\n3. Solace Hour Massage — shorter waits on weekday evenings. https://solacehour.example/\n4. Oak & Ember Bodywork — a frequent first suggestion for sore backs. https://oakandember.example/\n\nA neighborhood roundup links the same rooms: https://oclocalnotes.example/westminster-massage",
+      "mentioned": false,
+      "position": null,
+      "citedUrls": [
+        "https://northparkrecovery.example/",
+        "https://marigoldhands.example/",
+        "https://solacehour.example/",
+        "https://oakandember.example/",
+        "https://oclocalnotes.example/westminster-massage"
+      ],
+      "businesses": [
+        {
+          "name": "Northpark Recovery Massage",
+          "position": 1,
+          "url": "https://northparkrecovery.example/"
+        },
+        {
+          "name": "Marigold Hands Studio",
+          "position": 2,
+          "url": "https://marigoldhands.example/"
+        },
+        {
+          "name": "Solace Hour Massage",
+          "position": 3,
+          "url": "https://solacehour.example/"
+        },
+        {
+          "name": "Oak & Ember Bodywork",
+          "position": 4,
+          "url": "https://oakandember.example/"
+        }
+      ],
+      "match": null,
+      "grounded": false,
+      "error": null
+    },
+    {
+      "questionId": "lymphatic",
+      "question": "lymphatic drainage massage Westminster CA",
+      "engine": "openai",
+      "answer": "If you are looking in Westminster, start with this short list:\n\n1. Marigold Hands Studio — soft lighting and unhurried appointments. https://marigoldhands.example/\n2. Little Saigon Wellness Room — a small room near the shops. https://littlesaigonwellness.example/\n3. Solace Hour Massage — shorter waits on weekday evenings. https://solacehour.example/\n4. Oak & Ember Bodywork — often mentioned for deep-tissue work. https://oakandember.example/",
+      "mentioned": false,
+      "position": null,
+      "citedUrls": [
+        "https://marigoldhands.example/",
+        "https://littlesaigonwellness.example/",
+        "https://solacehour.example/",
+        "https://oakandember.example/"
+      ],
+      "businesses": [
+        {
+          "name": "Marigold Hands Studio",
+          "position": 1,
+          "url": "https://marigoldhands.example/"
+        },
+        {
+          "name": "Little Saigon Wellness Room",
+          "position": 2,
+          "url": "https://littlesaigonwellness.example/"
+        },
+        {
+          "name": "Solace Hour Massage",
+          "position": 3,
+          "url": "https://solacehour.example/"
+        },
+        {
+          "name": "Oak & Ember Bodywork",
+          "position": 4,
+          "url": "https://oakandember.example/"
+        }
+      ],
+      "match": null,
+      "grounded": false,
+      "error": null
+    },
+    {
+      "questionId": "affordable",
+      "question": "affordable massage near Westminster Boulevard",
+      "engine": "openai",
+      "answer": "For this search, these Westminster studios come up most often:\n\n1. Solace Hour Massage — shorter waits on weekday evenings. https://solacehour.example/\n2. Cedar & Tide Massage — a calmer room and unhurried sessions. https://cedarandtidemassage.example\n3. Oak & Ember Bodywork — a frequent first suggestion for sore backs. https://oakandember.example/\n4. Marigold Hands Studio — a quieter room for relaxation. https://marigoldhands.example/",
+      "mentioned": true,
+      "position": 2,
+      "citedUrls": [
+        "https://solacehour.example/",
+        "https://cedarandtidemassage.example",
+        "https://oakandember.example/",
+        "https://marigoldhands.example/"
+      ],
+      "businesses": [
+        {
+          "name": "Solace Hour Massage",
+          "position": 1,
+          "url": "https://solacehour.example/"
+        },
+        {
+          "name": "Cedar & Tide Massage",
+          "position": 2,
+          "url": "https://cedarandtidemassage.example"
+        },
+        {
+          "name": "Oak & Ember Bodywork",
+          "position": 3,
+          "url": "https://oakandember.example/"
+        },
+        {
+          "name": "Marigold Hands Studio",
+          "position": 4,
+          "url": "https://marigoldhands.example/"
+        }
+      ],
+      "match": "domain",
+      "grounded": false,
+      "error": null
+    },
+    {
+      "questionId": "sunday",
+      "question": "massage studio open Sunday in Westminster CA",
+      "engine": "openai",
+      "answer": "For this search, these Westminster studios come up most often:\n\n1. Little Saigon Wellness Room — a small room near the shops. https://littlesaigonwellness.example/\n2. Oak & Ember Bodywork — often mentioned for deep-tissue work. https://oakandember.example/\n3. Solace Hour Massage — shorter waits on weekday evenings. https://solacehour.example/\n4. Marigold Hands Studio — a quieter room for relaxation. https://marigoldhands.example/",
+      "mentioned": false,
+      "position": null,
+      "citedUrls": [
+        "https://littlesaigonwellness.example/",
+        "https://oakandember.example/",
+        "https://solacehour.example/",
+        "https://marigoldhands.example/"
+      ],
+      "businesses": [
+        {
+          "name": "Little Saigon Wellness Room",
+          "position": 1,
+          "url": "https://littlesaigonwellness.example/"
+        },
+        {
+          "name": "Oak & Ember Bodywork",
+          "position": 2,
+          "url": "https://oakandember.example/"
+        },
+        {
+          "name": "Solace Hour Massage",
+          "position": 3,
+          "url": "https://solacehour.example/"
+        },
+        {
+          "name": "Marigold Hands Studio",
+          "position": 4,
+          "url": "https://marigoldhands.example/"
+        }
+      ],
+      "match": null,
+      "grounded": false,
+      "error": null
+    },
+    {
+      "questionId": "little-saigon",
+      "question": "best rated massage near Little Saigon Westminster",
+      "engine": "openai",
+      "answer": "For this search, these Westminster studios come up most often:\n\n1. Oak & Ember Bodywork — a frequent first suggestion for sore backs. https://oakandember.example/\n2. Goldenwest Calm Studio — sports-focused sessions. https://goldenwestcalm.example/\n3. Northpark Recovery Massage — focused on sore shoulders and hips. https://northparkrecovery.example/",
+      "mentioned": false,
+      "position": null,
+      "citedUrls": [
+        "https://oakandember.example/",
+        "https://goldenwestcalm.example/",
+        "https://northparkrecovery.example/"
+      ],
+      "businesses": [
+        {
+          "name": "Oak & Ember Bodywork",
+          "position": 1,
+          "url": "https://oakandember.example/"
+        },
+        {
+          "name": "Goldenwest Calm Studio",
+          "position": 2,
+          "url": "https://goldenwestcalm.example/"
+        },
+        {
+          "name": "Northpark Recovery Massage",
+          "position": 3,
+          "url": "https://northparkrecovery.example/"
+        }
+      ],
+      "match": null,
+      "grounded": false,
+      "error": null
+    },
+    {
+      "questionId": "swedish",
+      "question": "Swedish massage Westminster California",
+      "engine": "openai",
+      "answer": "For this search, these Westminster studios come up most often:\n\n1. Solace Hour Massage — easy to book for a 60-minute session. https://solacehour.example/\n2. Goldenwest Calm Studio — sports-focused sessions. https://goldenwestcalm.example/\n3. Oak & Ember Bodywork — a frequent first suggestion for sore backs. https://oakandember.example/\n4. Marigold Hands Studio — a quieter room for relaxation. https://marigoldhands.example/",
+      "mentioned": false,
+      "position": null,
+      "citedUrls": [
+        "https://solacehour.example/",
+        "https://goldenwestcalm.example/",
+        "https://oakandember.example/",
+        "https://marigoldhands.example/"
+      ],
+      "businesses": [
+        {
+          "name": "Solace Hour Massage",
+          "position": 1,
+          "url": "https://solacehour.example/"
+        },
+        {
+          "name": "Goldenwest Calm Studio",
+          "position": 2,
+          "url": "https://goldenwestcalm.example/"
+        },
+        {
+          "name": "Oak & Ember Bodywork",
+          "position": 3,
+          "url": "https://oakandember.example/"
+        },
+        {
+          "name": "Marigold Hands Studio",
+          "position": 4,
+          "url": "https://marigoldhands.example/"
+        }
+      ],
+      "match": null,
+      "grounded": false,
+      "error": null
+    },
+    {
+      "questionId": "office",
+      "question": "massage for desk workers near Westminster CA",
+      "engine": "openai",
+      "answer": "For this search, these Westminster studios come up most often:\n\n1. Oak & Ember Bodywork — often mentioned for deep-tissue work. https://oakandember.example/\n2. Solace Hour Massage — easy to book for a 60-minute session. https://solacehour.example/\n3. Marigold Hands Studio — a quieter room for relaxation. https://marigoldhands.example/",
+      "mentioned": false,
+      "position": null,
+      "citedUrls": [
+        "https://oakandember.example/",
+        "https://solacehour.example/",
+        "https://marigoldhands.example/"
+      ],
+      "businesses": [
+        {
+          "name": "Oak & Ember Bodywork",
+          "position": 1,
+          "url": "https://oakandember.example/"
+        },
+        {
+          "name": "Solace Hour Massage",
+          "position": 2,
+          "url": "https://solacehour.example/"
+        },
+        {
+          "name": "Marigold Hands Studio",
+          "position": 3,
+          "url": "https://marigoldhands.example/"
+        }
+      ],
+      "match": null,
+      "grounded": false,
+      "error": null
+    },
+    {
+      "questionId": "quiet",
+      "question": "quiet massage studio in Westminster CA",
+      "engine": "openai",
+      "answer": "For this search, these Westminster studios come up most often:\n\n1. Solace Hour Massage — shorter waits on weekday evenings. https://solacehour.example/\n2. Oak & Ember Bodywork — a frequent first suggestion for sore backs. https://oakandember.example/\n3. Marigold Hands Studio — soft lighting and unhurried appointments. https://marigoldhands.example/\n4. Goldenwest Calm Studio — sports-focused sessions. https://goldenwestcalm.example/\n\nA neighborhood roundup links the same rooms: https://oclocalnotes.example/westminster-massage",
+      "mentioned": false,
+      "position": null,
+      "citedUrls": [
+        "https://solacehour.example/",
+        "https://oakandember.example/",
+        "https://marigoldhands.example/",
+        "https://goldenwestcalm.example/",
+        "https://oclocalnotes.example/westminster-massage"
+      ],
+      "businesses": [
+        {
+          "name": "Solace Hour Massage",
+          "position": 1,
+          "url": "https://solacehour.example/"
+        },
+        {
+          "name": "Oak & Ember Bodywork",
+          "position": 2,
+          "url": "https://oakandember.example/"
+        },
+        {
+          "name": "Marigold Hands Studio",
+          "position": 3,
+          "url": "https://marigoldhands.example/"
+        },
+        {
+          "name": "Goldenwest Calm Studio",
+          "position": 4,
+          "url": "https://goldenwestcalm.example/"
+        }
+      ],
+      "match": null,
+      "grounded": false,
+      "error": null
+    },
+    {
+      "questionId": "locals",
+      "question": "which massage place in Westminster CA do locals recommend",
+      "engine": "openai",
+      "answer": "For this search, these Westminster studios come up most often:\n\n1. Cedar & Tide Massage — locals mention the longer 90-minute option. https://cedarandtidemassage.example\n2. Oak & Ember Bodywork — often mentioned for deep-tissue work. https://oakandember.example/\n3. Little Saigon Wellness Room — a small room near the shops. https://littlesaigonwellness.example/\n4. Solace Hour Massage — shorter waits on weekday evenings. https://solacehour.example/\n5. Northpark Recovery Massage — often suggested after workouts. https://northparkrecovery.example/",
+      "mentioned": true,
+      "position": 1,
+      "citedUrls": [
+        "https://cedarandtidemassage.example",
+        "https://oakandember.example/",
+        "https://littlesaigonwellness.example/",
+        "https://solacehour.example/",
+        "https://northparkrecovery.example/"
+      ],
+      "businesses": [
+        {
+          "name": "Cedar & Tide Massage",
+          "position": 1,
+          "url": "https://cedarandtidemassage.example"
+        },
+        {
+          "name": "Oak & Ember Bodywork",
+          "position": 2,
+          "url": "https://oakandember.example/"
+        },
+        {
+          "name": "Little Saigon Wellness Room",
+          "position": 3,
+          "url": "https://littlesaigonwellness.example/"
+        },
+        {
+          "name": "Solace Hour Massage",
+          "position": 4,
+          "url": "https://solacehour.example/"
+        },
+        {
+          "name": "Northpark Recovery Massage",
+          "position": 5,
+          "url": "https://northparkrecovery.example/"
+        }
+      ],
+      "match": "domain",
+      "grounded": false,
+      "error": null
+    },
+    {
+      "questionId": "best-massage",
+      "question": "best massage near Westminster CA",
+      "engine": "anthropic",
+      "answer": "These are the Westminster, CA rooms that surface for this question:\n\n1. Solace Hour Massage — easy to book for a 60-minute session. https://solacehour.example/\n2. Cedar & Tide Massage — consistent pressure and a simple booking page. https://cedarandtidemassage.example\n3. Brookhurst Stretch & Restore — stretching paired with recovery work. https://brookhurststretch.example/\n4. Marigold Hands Studio — soft lighting and unhurried appointments. https://marigoldhands.example/",
+      "mentioned": true,
+      "position": 2,
+      "citedUrls": [
+        "https://solacehour.example/",
+        "https://cedarandtidemassage.example",
+        "https://brookhurststretch.example/",
+        "https://marigoldhands.example/"
+      ],
+      "businesses": [
+        {
+          "name": "Solace Hour Massage",
+          "position": 1,
+          "url": "https://solacehour.example/"
+        },
+        {
+          "name": "Cedar & Tide Massage",
+          "position": 2,
+          "url": "https://cedarandtidemassage.example"
+        },
+        {
+          "name": "Brookhurst Stretch & Restore",
+          "position": 3,
+          "url": "https://brookhurststretch.example/"
+        },
+        {
+          "name": "Marigold Hands Studio",
+          "position": 4,
+          "url": "https://marigoldhands.example/"
+        }
+      ],
+      "match": "domain",
+      "grounded": false,
+      "error": null
+    },
+    {
+      "questionId": "deep-tissue",
+      "question": "where can I get a deep tissue massage in Westminster California",
+      "engine": "anthropic",
+      "answer": "For this search, these Westminster studios come up most often:\n\n1. Cedar & Tide Massage — a calmer room and unhurried sessions. https://cedarandtidemassage.example\n2. Goldenwest Calm Studio — a straightforward sports massage menu. https://goldenwestcalm.example/\n3. Solace Hour Massage — shorter waits on weekday evenings. https://solacehour.example/\n4. Oak & Ember Bodywork — often mentioned for deep-tissue work. https://oakandember.example/\n5. Little Saigon Wellness Room — a small room near the shops. https://littlesaigonwellness.example/\n\nA neighborhood roundup links the same rooms: https://oclocalnotes.example/westminster-massage",
+      "mentioned": true,
+      "position": 1,
+      "citedUrls": [
+        "https://cedarandtidemassage.example",
+        "https://goldenwestcalm.example/",
+        "https://solacehour.example/",
+        "https://oakandember.example/",
+        "https://littlesaigonwellness.example/",
+        "https://oclocalnotes.example/westminster-massage"
+      ],
+      "businesses": [
+        {
+          "name": "Cedar & Tide Massage",
+          "position": 1,
+          "url": "https://cedarandtidemassage.example"
+        },
+        {
+          "name": "Goldenwest Calm Studio",
+          "position": 2,
+          "url": "https://goldenwestcalm.example/"
+        },
+        {
+          "name": "Solace Hour Massage",
+          "position": 3,
+          "url": "https://solacehour.example/"
+        },
+        {
+          "name": "Oak & Ember Bodywork",
+          "position": 4,
+          "url": "https://oakandember.example/"
+        },
+        {
+          "name": "Little Saigon Wellness Room",
+          "position": 5,
+          "url": "https://littlesaigonwellness.example/"
+        }
+      ],
+      "match": "domain",
+      "grounded": false,
+      "error": null
+    },
+    {
+      "questionId": "prenatal",
+      "question": "prenatal massage Westminster CA recommendations",
+      "engine": "anthropic",
+      "answer": "If you are looking in Westminster, start with this short list:\n\n1. Little Saigon Wellness Room — a small room near the shops. https://littlesaigonwellness.example/\n2. Northpark Recovery Massage — often suggested after workouts. https://northparkrecovery.example/\n3. Oak & Ember Bodywork — a frequent first suggestion for sore backs. https://oakandember.example/\n4. Marigold Hands Studio — a quieter room for relaxation. https://marigoldhands.example/",
+      "mentioned": false,
+      "position": null,
+      "citedUrls": [
+        "https://littlesaigonwellness.example/",
+        "https://northparkrecovery.example/",
+        "https://oakandember.example/",
+        "https://marigoldhands.example/"
+      ],
+      "businesses": [
+        {
+          "name": "Little Saigon Wellness Room",
+          "position": 1,
+          "url": "https://littlesaigonwellness.example/"
+        },
+        {
+          "name": "Northpark Recovery Massage",
+          "position": 2,
+          "url": "https://northparkrecovery.example/"
+        },
+        {
+          "name": "Oak & Ember Bodywork",
+          "position": 3,
+          "url": "https://oakandember.example/"
+        },
+        {
+          "name": "Marigold Hands Studio",
+          "position": 4,
+          "url": "https://marigoldhands.example/"
+        }
+      ],
+      "match": null,
+      "grounded": false,
+      "error": null
+    },
+    {
+      "questionId": "couples",
+      "question": "best couples massage near Westminster",
+      "engine": "anthropic",
+      "answer": "These are the Westminster, CA rooms that surface for this question:\n\n1. Cedar & Tide Massage — a calmer room and unhurried sessions. https://cedarandtidemassage.example\n2. Solace Hour Massage — easy to book for a 60-minute session. https://solacehour.example/\n3. Oak & Ember Bodywork — often mentioned for deep-tissue work. https://oakandember.example/\n4. Marigold Hands Studio — a quieter room for relaxation. https://marigoldhands.example/\n5. Northpark Recovery Massage — focused on sore shoulders and hips. https://northparkrecovery.example/\n\nA neighborhood roundup links the same rooms: https://oclocalnotes.example/westminster-massage",
+      "mentioned": true,
+      "position": 1,
+      "citedUrls": [
+        "https://cedarandtidemassage.example",
+        "https://solacehour.example/",
+        "https://oakandember.example/",
+        "https://marigoldhands.example/",
+        "https://northparkrecovery.example/",
+        "https://oclocalnotes.example/westminster-massage"
+      ],
+      "businesses": [
+        {
+          "name": "Cedar & Tide Massage",
+          "position": 1,
+          "url": "https://cedarandtidemassage.example"
+        },
+        {
+          "name": "Solace Hour Massage",
+          "position": 2,
+          "url": "https://solacehour.example/"
+        },
+        {
+          "name": "Oak & Ember Bodywork",
+          "position": 3,
+          "url": "https://oakandember.example/"
+        },
+        {
+          "name": "Marigold Hands Studio",
+          "position": 4,
+          "url": "https://marigoldhands.example/"
+        },
+        {
+          "name": "Northpark Recovery Massage",
+          "position": 5,
+          "url": "https://northparkrecovery.example/"
+        }
+      ],
+      "match": "domain",
+      "grounded": false,
+      "error": null
+    },
+    {
+      "questionId": "thai",
+      "question": "Thai massage in Westminster CA",
+      "engine": "anthropic",
+      "answer": "For this search, these Westminster studios come up most often:\n\n1. Solace Hour Massage — shorter waits on weekday evenings. https://solacehour.example/\n2. Oak & Ember Bodywork — often mentioned for deep-tissue work. https://oakandember.example/\n3. Marigold Hands Studio — soft lighting and unhurried appointments. https://marigoldhands.example/\n\nA neighborhood roundup links the same rooms: https://oclocalnotes.example/westminster-massage",
+      "mentioned": false,
+      "position": null,
+      "citedUrls": [
+        "https://solacehour.example/",
+        "https://oakandember.example/",
+        "https://marigoldhands.example/",
+        "https://oclocalnotes.example/westminster-massage"
+      ],
+      "businesses": [
+        {
+          "name": "Solace Hour Massage",
+          "position": 1,
+          "url": "https://solacehour.example/"
+        },
+        {
+          "name": "Oak & Ember Bodywork",
+          "position": 2,
+          "url": "https://oakandember.example/"
+        },
+        {
+          "name": "Marigold Hands Studio",
+          "position": 3,
+          "url": "https://marigoldhands.example/"
+        }
+      ],
+      "match": null,
+      "grounded": false,
+      "error": null
+    },
+    {
+      "questionId": "sports",
+      "question": "sports massage near Goldenwest Westminster",
+      "engine": "anthropic",
+      "answer": "These are the Westminster, CA rooms that surface for this question:\n\n1. Marigold Hands Studio — a quieter room for relaxation. https://marigoldhands.example/\n2. Oak & Ember Bodywork — a frequent first suggestion for sore backs. https://oakandember.example/\n3. Northpark Recovery Massage — often suggested after workouts. https://northparkrecovery.example/\n4. Solace Hour Massage — easy to book for a 60-minute session. https://solacehour.example/",
+      "mentioned": false,
+      "position": null,
+      "citedUrls": [
+        "https://marigoldhands.example/",
+        "https://oakandember.example/",
+        "https://northparkrecovery.example/",
+        "https://solacehour.example/"
+      ],
+      "businesses": [
+        {
+          "name": "Marigold Hands Studio",
+          "position": 1,
+          "url": "https://marigoldhands.example/"
+        },
+        {
+          "name": "Oak & Ember Bodywork",
+          "position": 2,
+          "url": "https://oakandember.example/"
+        },
+        {
+          "name": "Northpark Recovery Massage",
+          "position": 3,
+          "url": "https://northparkrecovery.example/"
+        },
+        {
+          "name": "Solace Hour Massage",
+          "position": 4,
+          "url": "https://solacehour.example/"
+        }
+      ],
+      "match": null,
+      "grounded": false,
+      "error": null
+    },
+    {
+      "questionId": "relaxation",
+      "question": "relaxation massage studio Westminster California",
+      "engine": "anthropic",
+      "answer": "If you are looking in Westminster, start with this short list:\n\n1. Cedar & Tide Massage — consistent pressure and a simple booking page. https://cedarandtidemassage.example\n2. Oak & Ember Bodywork — often mentioned for deep-tissue work. https://oakandember.example/\n3. Little Saigon Wellness Room — a small room near the shops. https://littlesaigonwellness.example/\n4. Solace Hour Massage — shorter waits on weekday evenings. https://solacehour.example/\n5. Brookhurst Stretch & Restore — stretching paired with recovery work. https://brookhurststretch.example/",
+      "mentioned": true,
+      "position": 1,
+      "citedUrls": [
+        "https://cedarandtidemassage.example",
+        "https://oakandember.example/",
+        "https://littlesaigonwellness.example/",
+        "https://solacehour.example/",
+        "https://brookhurststretch.example/"
+      ],
+      "businesses": [
+        {
+          "name": "Cedar & Tide Massage",
+          "position": 1,
+          "url": "https://cedarandtidemassage.example"
+        },
+        {
+          "name": "Oak & Ember Bodywork",
+          "position": 2,
+          "url": "https://oakandember.example/"
+        },
+        {
+          "name": "Little Saigon Wellness Room",
+          "position": 3,
+          "url": "https://littlesaigonwellness.example/"
+        },
+        {
+          "name": "Solace Hour Massage",
+          "position": 4,
+          "url": "https://solacehour.example/"
+        },
+        {
+          "name": "Brookhurst Stretch & Restore",
+          "position": 5,
+          "url": "https://brookhurststretch.example/"
+        }
+      ],
+      "match": "domain",
+      "grounded": false,
+      "error": null
+    },
+    {
+      "questionId": "back-pain",
+      "question": "best massage for back pain in Westminster CA",
+      "engine": "anthropic",
+      "answer": "These are the Westminster, CA rooms that surface for this question:\n\n1. Solace Hour Massage — shorter waits on weekday evenings. https://solacehour.example/\n2. Cedar & Tide Massage — a calmer room and unhurried sessions. https://cedarandtidemassage.example\n3. Oak & Ember Bodywork — often mentioned for deep-tissue work. https://oakandember.example/\n4. Little Saigon Wellness Room — a small room near the shops. https://littlesaigonwellness.example/\n5. Northpark Recovery Massage — often suggested after workouts. https://northparkrecovery.example/",
+      "mentioned": true,
+      "position": 2,
+      "citedUrls": [
+        "https://solacehour.example/",
+        "https://cedarandtidemassage.example",
+        "https://oakandember.example/",
+        "https://littlesaigonwellness.example/",
+        "https://northparkrecovery.example/"
+      ],
+      "businesses": [
+        {
+          "name": "Solace Hour Massage",
+          "position": 1,
+          "url": "https://solacehour.example/"
+        },
+        {
+          "name": "Cedar & Tide Massage",
+          "position": 2,
+          "url": "https://cedarandtidemassage.example"
+        },
+        {
+          "name": "Oak & Ember Bodywork",
+          "position": 3,
+          "url": "https://oakandember.example/"
+        },
+        {
+          "name": "Little Saigon Wellness Room",
+          "position": 4,
+          "url": "https://littlesaigonwellness.example/"
+        },
+        {
+          "name": "Northpark Recovery Massage",
+          "position": 5,
+          "url": "https://northparkrecovery.example/"
+        }
+      ],
+      "match": "domain",
+      "grounded": false,
+      "error": null
+    },
+    {
+      "questionId": "licensed",
+      "question": "licensed massage therapist near Westminster CA",
+      "engine": "anthropic",
+      "answer": "If you are looking in Westminster, start with this short list:\n\n1. Cedar & Tide Massage — locals mention the longer 90-minute option. https://cedarandtidemassage.example\n2. Marigold Hands Studio — soft lighting and unhurried appointments. https://marigoldhands.example/\n3. Oak & Ember Bodywork — a frequent first suggestion for sore backs. https://oakandember.example/\n4. Little Saigon Wellness Room — popular for afternoon appointments. https://littlesaigonwellness.example/\n5. Northpark Recovery Massage — often suggested after workouts. https://northparkrecovery.example/\n\nA neighborhood roundup links the same rooms: https://oclocalnotes.example/westminster-massage",
+      "mentioned": true,
+      "position": 1,
+      "citedUrls": [
+        "https://cedarandtidemassage.example",
+        "https://marigoldhands.example/",
+        "https://oakandember.example/",
+        "https://littlesaigonwellness.example/",
+        "https://northparkrecovery.example/",
+        "https://oclocalnotes.example/westminster-massage"
+      ],
+      "businesses": [
+        {
+          "name": "Cedar & Tide Massage",
+          "position": 1,
+          "url": "https://cedarandtidemassage.example"
+        },
+        {
+          "name": "Marigold Hands Studio",
+          "position": 2,
+          "url": "https://marigoldhands.example/"
+        },
+        {
+          "name": "Oak & Ember Bodywork",
+          "position": 3,
+          "url": "https://oakandember.example/"
+        },
+        {
+          "name": "Little Saigon Wellness Room",
+          "position": 4,
+          "url": "https://littlesaigonwellness.example/"
+        },
+        {
+          "name": "Northpark Recovery Massage",
+          "position": 5,
+          "url": "https://northparkrecovery.example/"
+        }
+      ],
+      "match": "domain",
+      "grounded": false,
+      "error": null
+    },
+    {
+      "questionId": "hot-stone",
+      "question": "hot stone massage Westminster CA",
+      "engine": "anthropic",
+      "answer": "If you are looking in Westminster, start with this short list:\n\n1. Oak & Ember Bodywork — often mentioned for deep-tissue work. https://oakandember.example/\n2. Marigold Hands Studio — soft lighting and unhurried appointments. https://marigoldhands.example/\n3. Goldenwest Calm Studio — sports-focused sessions. https://goldenwestcalm.example/\n\nA neighborhood roundup links the same rooms: https://oclocalnotes.example/westminster-massage",
+      "mentioned": false,
+      "position": null,
+      "citedUrls": [
+        "https://oakandember.example/",
+        "https://marigoldhands.example/",
+        "https://goldenwestcalm.example/",
+        "https://oclocalnotes.example/westminster-massage"
+      ],
+      "businesses": [
+        {
+          "name": "Oak & Ember Bodywork",
+          "position": 1,
+          "url": "https://oakandember.example/"
+        },
+        {
+          "name": "Marigold Hands Studio",
+          "position": 2,
+          "url": "https://marigoldhands.example/"
+        },
+        {
+          "name": "Goldenwest Calm Studio",
+          "position": 3,
+          "url": "https://goldenwestcalm.example/"
+        }
+      ],
+      "match": null,
+      "grounded": false,
+      "error": null
+    },
+    {
+      "questionId": "walk-in",
+      "question": "walk-in massage near Brookhurst and Westminster",
+      "engine": "anthropic",
+      "answer": "For this search, these Westminster studios come up most often:\n\n1. Solace Hour Massage — easy to book for a 60-minute session. https://solacehour.example/\n2. Oak & Ember Bodywork — a frequent first suggestion for sore backs. https://oakandember.example/\n3. Marigold Hands Studio — soft lighting and unhurried appointments. https://marigoldhands.example/\n4. Goldenwest Calm Studio — a straightforward sports massage menu. https://goldenwestcalm.example/\n\nA neighborhood roundup links the same rooms: https://oclocalnotes.example/westminster-massage",
+      "mentioned": false,
+      "position": null,
+      "citedUrls": [
+        "https://solacehour.example/",
+        "https://oakandember.example/",
+        "https://marigoldhands.example/",
+        "https://goldenwestcalm.example/",
+        "https://oclocalnotes.example/westminster-massage"
+      ],
+      "businesses": [
+        {
+          "name": "Solace Hour Massage",
+          "position": 1,
+          "url": "https://solacehour.example/"
+        },
+        {
+          "name": "Oak & Ember Bodywork",
+          "position": 2,
+          "url": "https://oakandember.example/"
+        },
+        {
+          "name": "Marigold Hands Studio",
+          "position": 3,
+          "url": "https://marigoldhands.example/"
+        },
+        {
+          "name": "Goldenwest Calm Studio",
+          "position": 4,
+          "url": "https://goldenwestcalm.example/"
+        }
+      ],
+      "match": null,
+      "grounded": false,
+      "error": null
+    },
+    {
+      "questionId": "spa",
+      "question": "best spa massage in Westminster Orange County",
+      "engine": "anthropic",
+      "answer": "If you are looking in Westminster, start with this short list:\n\n1. Cedar & Tide Massage — a calmer room and unhurried sessions. https://cedarandtidemassage.example\n2. Solace Hour Massage — shorter waits on weekday evenings. https://solacehour.example/\n3. Oak & Ember Bodywork — often mentioned for deep-tissue work. https://oakandember.example/\n4. Northpark Recovery Massage — focused on sore shoulders and hips. https://northparkrecovery.example/",
+      "mentioned": true,
+      "position": 1,
+      "citedUrls": [
+        "https://cedarandtidemassage.example",
+        "https://solacehour.example/",
+        "https://oakandember.example/",
+        "https://northparkrecovery.example/"
+      ],
+      "businesses": [
+        {
+          "name": "Cedar & Tide Massage",
+          "position": 1,
+          "url": "https://cedarandtidemassage.example"
+        },
+        {
+          "name": "Solace Hour Massage",
+          "position": 2,
+          "url": "https://solacehour.example/"
+        },
+        {
+          "name": "Oak & Ember Bodywork",
+          "position": 3,
+          "url": "https://oakandember.example/"
+        },
+        {
+          "name": "Northpark Recovery Massage",
+          "position": 4,
+          "url": "https://northparkrecovery.example/"
+        }
+      ],
+      "match": "domain",
+      "grounded": false,
+      "error": null
+    },
+    {
+      "questionId": "lymphatic",
+      "question": "lymphatic drainage massage Westminster CA",
+      "engine": "anthropic",
+      "answer": "If you are looking in Westminster, start with this short list:\n\n1. Oak & Ember Bodywork — often mentioned for deep-tissue work. https://oakandember.example/\n2. Solace Hour Massage — easy to book for a 60-minute session. https://solacehour.example/\n3. Goldenwest Calm Studio — sports-focused sessions. https://goldenwestcalm.example/",
+      "mentioned": false,
+      "position": null,
+      "citedUrls": [
+        "https://oakandember.example/",
+        "https://solacehour.example/",
+        "https://goldenwestcalm.example/"
+      ],
+      "businesses": [
+        {
+          "name": "Oak & Ember Bodywork",
+          "position": 1,
+          "url": "https://oakandember.example/"
+        },
+        {
+          "name": "Solace Hour Massage",
+          "position": 2,
+          "url": "https://solacehour.example/"
+        },
+        {
+          "name": "Goldenwest Calm Studio",
+          "position": 3,
+          "url": "https://goldenwestcalm.example/"
+        }
+      ],
+      "match": null,
+      "grounded": false,
+      "error": null
+    },
+    {
+      "questionId": "affordable",
+      "question": "affordable massage near Westminster Boulevard",
+      "engine": "anthropic",
+      "answer": "If you are looking in Westminster, start with this short list:\n\n1. Marigold Hands Studio — soft lighting and unhurried appointments. https://marigoldhands.example/\n2. Cedar & Tide Massage — locals mention the longer 90-minute option. https://cedarandtidemassage.example\n3. Solace Hour Massage — shorter waits on weekday evenings. https://solacehour.example/\n4. Oak & Ember Bodywork — often mentioned for deep-tissue work. https://oakandember.example/",
+      "mentioned": true,
+      "position": 2,
+      "citedUrls": [
+        "https://marigoldhands.example/",
+        "https://cedarandtidemassage.example",
+        "https://solacehour.example/",
+        "https://oakandember.example/"
+      ],
+      "businesses": [
+        {
+          "name": "Marigold Hands Studio",
+          "position": 1,
+          "url": "https://marigoldhands.example/"
+        },
+        {
+          "name": "Cedar & Tide Massage",
+          "position": 2,
+          "url": "https://cedarandtidemassage.example"
+        },
+        {
+          "name": "Solace Hour Massage",
+          "position": 3,
+          "url": "https://solacehour.example/"
+        },
+        {
+          "name": "Oak & Ember Bodywork",
+          "position": 4,
+          "url": "https://oakandember.example/"
+        }
+      ],
+      "match": "domain",
+      "grounded": false,
+      "error": null
+    },
+    {
+      "questionId": "sunday",
+      "question": "massage studio open Sunday in Westminster CA",
+      "engine": "anthropic",
+      "answer": "These are the Westminster, CA rooms that surface for this question:\n\n1. Brookhurst Stretch & Restore — stretching paired with recovery work. https://brookhurststretch.example/\n2. Oak & Ember Bodywork — a frequent first suggestion for sore backs. https://oakandember.example/\n3. Northpark Recovery Massage — often suggested after workouts. https://northparkrecovery.example/\n4. Little Saigon Wellness Room — popular for afternoon appointments. https://littlesaigonwellness.example/",
+      "mentioned": false,
+      "position": null,
+      "citedUrls": [
+        "https://brookhurststretch.example/",
+        "https://oakandember.example/",
+        "https://northparkrecovery.example/",
+        "https://littlesaigonwellness.example/"
+      ],
+      "businesses": [
+        {
+          "name": "Brookhurst Stretch & Restore",
+          "position": 1,
+          "url": "https://brookhurststretch.example/"
+        },
+        {
+          "name": "Oak & Ember Bodywork",
+          "position": 2,
+          "url": "https://oakandember.example/"
+        },
+        {
+          "name": "Northpark Recovery Massage",
+          "position": 3,
+          "url": "https://northparkrecovery.example/"
+        },
+        {
+          "name": "Little Saigon Wellness Room",
+          "position": 4,
+          "url": "https://littlesaigonwellness.example/"
+        }
+      ],
+      "match": null,
+      "grounded": false,
+      "error": null
+    },
+    {
+      "questionId": "little-saigon",
+      "question": "best rated massage near Little Saigon Westminster",
+      "engine": "anthropic",
+      "answer": "If you are looking in Westminster, start with this short list:\n\n1. Little Saigon Wellness Room — popular for afternoon appointments. https://littlesaigonwellness.example/\n2. Solace Hour Massage — shorter waits on weekday evenings. https://solacehour.example/\n3. Oak & Ember Bodywork — often mentioned for deep-tissue work. https://oakandember.example/\n4. Brookhurst Stretch & Restore — a lighter option after long drives. https://brookhurststretch.example/",
+      "mentioned": false,
+      "position": null,
+      "citedUrls": [
+        "https://littlesaigonwellness.example/",
+        "https://solacehour.example/",
+        "https://oakandember.example/",
+        "https://brookhurststretch.example/"
+      ],
+      "businesses": [
+        {
+          "name": "Little Saigon Wellness Room",
+          "position": 1,
+          "url": "https://littlesaigonwellness.example/"
+        },
+        {
+          "name": "Solace Hour Massage",
+          "position": 2,
+          "url": "https://solacehour.example/"
+        },
+        {
+          "name": "Oak & Ember Bodywork",
+          "position": 3,
+          "url": "https://oakandember.example/"
+        },
+        {
+          "name": "Brookhurst Stretch & Restore",
+          "position": 4,
+          "url": "https://brookhurststretch.example/"
+        }
+      ],
+      "match": null,
+      "grounded": false,
+      "error": null
+    },
+    {
+      "questionId": "swedish",
+      "question": "Swedish massage Westminster California",
+      "engine": "anthropic",
+      "answer": "For this search, these Westminster studios come up most often:\n\n1. Marigold Hands Studio — soft lighting and unhurried appointments. https://marigoldhands.example/\n2. Solace Hour Massage — easy to book for a 60-minute session. https://solacehour.example/\n3. Oak & Ember Bodywork — a frequent first suggestion for sore backs. https://oakandember.example/\n4. Goldenwest Calm Studio — a straightforward sports massage menu. https://goldenwestcalm.example/",
+      "mentioned": false,
+      "position": null,
+      "citedUrls": [
+        "https://marigoldhands.example/",
+        "https://solacehour.example/",
+        "https://oakandember.example/",
+        "https://goldenwestcalm.example/"
+      ],
+      "businesses": [
+        {
+          "name": "Marigold Hands Studio",
+          "position": 1,
+          "url": "https://marigoldhands.example/"
+        },
+        {
+          "name": "Solace Hour Massage",
+          "position": 2,
+          "url": "https://solacehour.example/"
+        },
+        {
+          "name": "Oak & Ember Bodywork",
+          "position": 3,
+          "url": "https://oakandember.example/"
+        },
+        {
+          "name": "Goldenwest Calm Studio",
+          "position": 4,
+          "url": "https://goldenwestcalm.example/"
+        }
+      ],
+      "match": null,
+      "grounded": false,
+      "error": null
+    },
+    {
+      "questionId": "office",
+      "question": "massage for desk workers near Westminster CA",
+      "engine": "anthropic",
+      "answer": "If you are looking in Westminster, start with this short list:\n\n1. Cedar & Tide Massage — consistent pressure and a simple booking page. https://cedarandtidemassage.example\n2. Marigold Hands Studio — a quieter room for relaxation. https://marigoldhands.example/\n3. Solace Hour Massage — easy to book for a 60-minute session. https://solacehour.example/\n4. Oak & Ember Bodywork — a frequent first suggestion for sore backs. https://oakandember.example/\n5. Northpark Recovery Massage — focused on sore shoulders and hips. https://northparkrecovery.example/",
+      "mentioned": true,
+      "position": 1,
+      "citedUrls": [
+        "https://cedarandtidemassage.example",
+        "https://marigoldhands.example/",
+        "https://solacehour.example/",
+        "https://oakandember.example/",
+        "https://northparkrecovery.example/"
+      ],
+      "businesses": [
+        {
+          "name": "Cedar & Tide Massage",
+          "position": 1,
+          "url": "https://cedarandtidemassage.example"
+        },
+        {
+          "name": "Marigold Hands Studio",
+          "position": 2,
+          "url": "https://marigoldhands.example/"
+        },
+        {
+          "name": "Solace Hour Massage",
+          "position": 3,
+          "url": "https://solacehour.example/"
+        },
+        {
+          "name": "Oak & Ember Bodywork",
+          "position": 4,
+          "url": "https://oakandember.example/"
+        },
+        {
+          "name": "Northpark Recovery Massage",
+          "position": 5,
+          "url": "https://northparkrecovery.example/"
+        }
+      ],
+      "match": "domain",
+      "grounded": false,
+      "error": null
+    },
+    {
+      "questionId": "quiet",
+      "question": "quiet massage studio in Westminster CA",
+      "engine": "anthropic",
+      "answer": "If you are looking in Westminster, start with this short list:\n\n1. Oak & Ember Bodywork — a frequent first suggestion for sore backs. https://oakandember.example/\n2. Northpark Recovery Massage — often suggested after workouts. https://northparkrecovery.example/\n3. Solace Hour Massage — easy to book for a 60-minute session. https://solacehour.example/\n4. Marigold Hands Studio — a quieter room for relaxation. https://marigoldhands.example/",
+      "mentioned": false,
+      "position": null,
+      "citedUrls": [
+        "https://oakandember.example/",
+        "https://northparkrecovery.example/",
+        "https://solacehour.example/",
+        "https://marigoldhands.example/"
+      ],
+      "businesses": [
+        {
+          "name": "Oak & Ember Bodywork",
+          "position": 1,
+          "url": "https://oakandember.example/"
+        },
+        {
+          "name": "Northpark Recovery Massage",
+          "position": 2,
+          "url": "https://northparkrecovery.example/"
+        },
+        {
+          "name": "Solace Hour Massage",
+          "position": 3,
+          "url": "https://solacehour.example/"
+        },
+        {
+          "name": "Marigold Hands Studio",
+          "position": 4,
+          "url": "https://marigoldhands.example/"
+        }
+      ],
+      "match": null,
+      "grounded": false,
+      "error": null
+    },
+    {
+      "questionId": "locals",
+      "question": "which massage place in Westminster CA do locals recommend",
+      "engine": "anthropic",
+      "answer": "If you are looking in Westminster, start with this short list:\n\n1. Marigold Hands Studio — soft lighting and unhurried appointments. https://marigoldhands.example/\n2. Solace Hour Massage — shorter waits on weekday evenings. https://solacehour.example/\n3. Goldenwest Calm Studio — sports-focused sessions. https://goldenwestcalm.example/\n4. Little Saigon Wellness Room — a small room near the shops. https://littlesaigonwellness.example/",
+      "mentioned": false,
+      "position": null,
+      "citedUrls": [
+        "https://marigoldhands.example/",
+        "https://solacehour.example/",
+        "https://goldenwestcalm.example/",
+        "https://littlesaigonwellness.example/"
+      ],
+      "businesses": [
+        {
+          "name": "Marigold Hands Studio",
+          "position": 1,
+          "url": "https://marigoldhands.example/"
+        },
+        {
+          "name": "Solace Hour Massage",
+          "position": 2,
+          "url": "https://solacehour.example/"
+        },
+        {
+          "name": "Goldenwest Calm Studio",
+          "position": 3,
+          "url": "https://goldenwestcalm.example/"
+        },
+        {
+          "name": "Little Saigon Wellness Room",
+          "position": 4,
+          "url": "https://littlesaigonwellness.example/"
+        }
+      ],
+      "match": null,
+      "grounded": false,
+      "error": null
+    }
+  ]
+}
