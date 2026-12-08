@@ -1,0 +1,32 @@
+{
+  "business": {
+    "name": "Cedar & Tide Massage",
+    "city": "Westminster",
+    "region": "CA",
+    "category": "massage studio",
+    "website": "https://cedarandtidemassage.example",
+    "aliases": ["Cedar and Tide", "Cedar Tide Massage"]
+  },
+  "questions": [
+    { "id": "best-massage", "text": "best massage near Westminster CA" },
+    { "id": "deep-tissue", "text": "where can I get a deep tissue massage in Westminster California" },
+    { "id": "prenatal", "text": "prenatal massage Westminster CA recommendations" },
+    { "id": "couples", "text": "best couples massage near Westminster" },
+    { "id": "thai", "text": "Thai massage in Westminster CA" },
+    { "id": "sports", "text": "sports massage near Goldenwest Westminster" },
+    { "id": "relaxation", "text": "relaxation massage studio Westminster California" },
+    { "id": "back-pain", "text": "best massage for back pain in Westminster CA" },
+    { "id": "licensed", "text": "licensed massage therapist near Westminster CA" },
+    { "id": "hot-stone", "text": "hot stone massage Westminster CA" },
+    { "id": "walk-in", "text": "walk-in massage near Brookhurst and Westminster" },
+    { "id": "spa", "text": "best spa massage in Westminster Orange County" },
+    { "id": "lymphatic", "text": "lymphatic drainage massage Westminster CA" },
+    { "id": "affordable", "text": "affordable massage near Westminster Boulevard" },
+    { "id": "sunday", "text": "massage studio open Sunday in Westminster CA" },
+    { "id": "little-saigon", "text": "best rated massage near Little Saigon Westminster" },
+    { "id": "swedish", "text": "Swedish massage Westminster California" },
+    { "id": "office", "text": "massage for desk workers near Westminster CA" },
+    { "id": "quiet", "text": "quiet massage studio in Westminster CA" },
+    { "id": "locals", "text": "which massage place in Westminster CA do locals recommend" }
+  ]
+}
