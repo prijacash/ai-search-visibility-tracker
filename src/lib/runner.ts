@@ -2,6 +2,7 @@ import { hasAnyEngineKey, loadConfig } from "./config";
 import { resolveEngines } from "./engines/registry";
 import type { EngineAdapter } from "./engines/types";
 import { EngineRequestError } from "./http";
+import { summarizeGrounding } from "./grounding";
 import { analyzeVisibility } from "./mention";
 import { getStore, type RunStore } from "./storage";
 import type { Question, QuestionResult, RunMode, TrackerConfig, VisibilityRun } from "./types";
@@ -37,6 +38,7 @@ function errorResult(question: Question, engine: QuestionResult["engine"], messa
     businesses: [],
     match: null,
     grounded: false,
+    groundingNote: null,
     error: message,
   };
 }
@@ -47,7 +49,7 @@ function isReadOnly(error: unknown): boolean {
 }
 
 const READ_ONLY_WARNING =
-  "The run was computed but not stored. This filesystem is read-only, which is what happens on Vercel. Run npm run check on a machine with a writable disk, or add a Supabase or Vercel Blob implementation of RunStore before relying on the weekly cron.";
+  "The run was computed but not stored. This filesystem is read-only, which is what happens on Vercel. Set SUPABASE_URL and SUPABASE_SERVICE_ROLE_KEY so cron can save to Postgres, or run npm run check on a machine with a writable disk.";
 
 export async function runVisibilityCheck(options?: {
   now?: Date;
@@ -93,6 +95,7 @@ export async function runVisibilityCheck(options?: {
           businesses: analysis.businesses,
           match: analysis.match,
           grounded: answer.grounded,
+          groundingNote: answer.groundingNote,
           error: null,
         });
       } catch (error) {
@@ -106,8 +109,8 @@ export async function runVisibilityCheck(options?: {
     }
   }
 
-  const run: VisibilityRun = {
-    version: 1,
+  const draft = {
+    version: 1 as const,
     id: ranAt.replace(/[:.]/g, "-"),
     ranAt,
     mode: resolved.mode,
@@ -115,6 +118,7 @@ export async function runVisibilityCheck(options?: {
     engines: resolved.engines.map((engine) => engine.id),
     results,
   };
+  const run: VisibilityRun = { ...draft, ...summarizeGrounding(draft) };
 
   const store = options?.store ?? getStore();
   try {

@@ -27,17 +27,19 @@ function bannerFor(usingLive: boolean, keysPresent: boolean): Banner {
   };
 }
 
-async function readStoredRuns(): Promise<VisibilityRun[]> {
+async function readStoredRuns(): Promise<{ runs: VisibilityRun[]; warning: string | null }> {
   try {
-    return await getStore().listRuns();
-  } catch {
-    return [];
+    return { runs: await getStore().listRuns(), warning: null };
+  } catch (error) {
+    const message = error instanceof Error ? error.message : "Saved runs could not be read.";
+    return { runs: [], warning: message };
   }
 }
 
 export const getDashboard = cache(async () => {
   const config = loadConfig();
-  const stored = await readStoredRuns();
+  const storedRead = await readStoredRuns();
+  const stored = storedRead.runs;
   const source = stored.length > 0 ? stored : buildSampleRuns(config);
   const live = source.filter((run) => run.mode === "live");
   const usingLive = live.length > 0;
@@ -48,5 +50,6 @@ export const getDashboard = cache(async () => {
     runs,
     banner: bannerFor(usingLive, hasAnyEngineKey()),
     aggregates: aggregateRuns(runs, config.questions),
+    storageWarning: storedRead.warning,
   };
 });

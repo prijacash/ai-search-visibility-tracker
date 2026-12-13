@@ -26,6 +26,7 @@ function toAnswer(raw: string, extraUrls: string[] = []): EngineAnswer {
     businesses: structured.businesses,
     citedUrls: uniqueUrls([...extraUrls, ...extractUrls(structured.answer)]),
     grounded: false,
+    groundingNote: null,
   };
 }
 

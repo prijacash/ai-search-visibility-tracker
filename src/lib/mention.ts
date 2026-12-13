@@ -1,6 +1,7 @@
 import {
   extractStructuredAnswer,
   extractUrls,
+  parseMarkdownBusinesses,
   parseNumberedBusinesses,
   uniqueUrls,
 } from "./parse-answer";
@@ -247,6 +248,7 @@ export function analyzeVisibility(input: {
     input.businesses ?? [],
     structured.businesses,
     parseNumberedBusinesses(structured.answer),
+    parseMarkdownBusinesses(structured.answer),
   ]);
   const citedUrls = uniqueUrls([
     ...(input.citedUrls ?? []),

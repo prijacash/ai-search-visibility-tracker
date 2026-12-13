@@ -1,3 +1,4 @@
+import { summarizeGrounding } from "../grounding";
 import { analyzeVisibility } from "../mention";
 import { loadConfig } from "../config";
 import type { EngineId, Question, QuestionResult, TrackerConfig, VisibilityRun } from "../types";
@@ -30,6 +31,7 @@ export function buildDemoResult(
     businesses: analysis.businesses,
     match: analysis.match,
     grounded: false,
+    groundingNote: null,
     error: null,
   };
 }
@@ -39,15 +41,16 @@ export function buildSampleRun(config: TrackerConfig, ranAt: string): Visibility
     config.questions.map((question) => buildDemoResult(config, question, engine, ranAt)),
   );
   const day = ranAt.slice(0, 10);
-  return {
-    version: 1,
+  const draft = {
+    version: 1 as const,
     id: `sample-${day}`,
     ranAt,
-    mode: "demo",
+    mode: "demo" as const,
     business: config.business,
     engines: [...ENGINE_ORDER],
     results,
   };
+  return { ...draft, ...summarizeGrounding(draft) };
 }
 
 export function buildSampleRuns(config: TrackerConfig = loadConfig()): VisibilityRun[] {

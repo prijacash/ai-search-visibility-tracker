@@ -53,6 +53,7 @@
       ],
       "match": null,
       "grounded": false,
+      "groundingNote": null,
       "error": null
     },
     {
@@ -98,6 +99,7 @@
       ],
       "match": "domain",
       "grounded": false,
+      "groundingNote": null,
       "error": null
     },
     {
@@ -132,6 +134,7 @@
       ],
       "match": null,
       "grounded": false,
+      "groundingNote": null,
       "error": null
     },
     {
@@ -166,6 +169,7 @@
       ],
       "match": null,
       "grounded": false,
+      "groundingNote": null,
       "error": null
     },
     {
@@ -199,6 +203,7 @@
       ],
       "match": null,
       "grounded": false,
+      "groundingNote": null,
       "error": null
     },
     {
@@ -239,6 +244,7 @@
       ],
       "match": null,
       "grounded": false,
+      "groundingNote": null,
       "error": null
     },
     {
@@ -284,6 +290,7 @@
       ],
       "match": "domain",
       "grounded": false,
+      "groundingNote": null,
       "error": null
     },
     {
@@ -317,6 +324,7 @@
       ],
       "match": null,
       "grounded": false,
+      "groundingNote": null,
       "error": null
     },
     {
@@ -357,6 +365,7 @@
       ],
       "match": null,
       "grounded": false,
+      "groundingNote": null,
       "error": null
     },
     {
@@ -390,6 +399,7 @@
       ],
       "match": null,
       "grounded": false,
+      "groundingNote": null,
       "error": null
     },
     {
@@ -423,6 +433,7 @@
       ],
       "match": null,
       "grounded": false,
+      "groundingNote": null,
       "error": null
     },
     {
@@ -468,6 +479,7 @@
       ],
       "match": "domain",
       "grounded": false,
+      "groundingNote": null,
       "error": null
     },
     {
@@ -508,6 +520,7 @@
       ],
       "match": null,
       "grounded": false,
+      "groundingNote": null,
       "error": null
     },
     {
@@ -548,6 +561,7 @@
       ],
       "match": null,
       "grounded": false,
+      "groundingNote": null,
       "error": null
     },
     {
@@ -588,6 +602,7 @@
       ],
       "match": null,
       "grounded": false,
+      "groundingNote": null,
       "error": null
     },
     {
@@ -628,6 +643,7 @@
       ],
       "match": null,
       "grounded": false,
+      "groundingNote": null,
       "error": null
     },
     {
@@ -667,6 +683,7 @@
       ],
       "match": null,
       "grounded": false,
+      "groundingNote": null,
       "error": null
     },
     {
@@ -706,6 +723,7 @@
       ],
       "match": "domain",
       "grounded": false,
+      "groundingNote": null,
       "error": null
     },
     {
@@ -745,6 +763,7 @@
       ],
       "match": null,
       "grounded": false,
+      "groundingNote": null,
       "error": null
     },
     {
@@ -784,6 +803,7 @@
       ],
       "match": null,
       "grounded": false,
+      "groundingNote": null,
       "error": null
     },
     {
@@ -830,6 +850,7 @@
       ],
       "match": "domain",
       "grounded": false,
+      "groundingNote": null,
       "error": null
     },
     {
@@ -875,6 +896,7 @@
       ],
       "match": "domain",
       "grounded": false,
+      "groundingNote": null,
       "error": null
     },
     {
@@ -909,6 +931,7 @@
       ],
       "match": null,
       "grounded": false,
+      "groundingNote": null,
       "error": null
     },
     {
@@ -949,6 +972,7 @@
       ],
       "match": null,
       "grounded": false,
+      "groundingNote": null,
       "error": null
     },
     {
@@ -989,6 +1013,7 @@
       ],
       "match": null,
       "grounded": false,
+      "groundingNote": null,
       "error": null
     },
     {
@@ -1029,6 +1054,7 @@
       ],
       "match": "domain",
       "grounded": false,
+      "groundingNote": null,
       "error": null
     },
     {
@@ -1069,6 +1095,7 @@
       ],
       "match": "domain",
       "grounded": false,
+      "groundingNote": null,
       "error": null
     },
     {
@@ -1103,6 +1130,7 @@
       ],
       "match": null,
       "grounded": false,
+      "groundingNote": null,
       "error": null
     },
     {
@@ -1137,6 +1165,7 @@
       ],
       "match": null,
       "grounded": false,
+      "groundingNote": null,
       "error": null
     },
     {
@@ -1177,6 +1206,7 @@
       ],
       "match": null,
       "grounded": false,
+      "groundingNote": null,
       "error": null
     },
     {
@@ -1216,6 +1246,7 @@
       ],
       "match": null,
       "grounded": false,
+      "groundingNote": null,
       "error": null
     },
     {
@@ -1249,6 +1280,7 @@
       ],
       "match": null,
       "grounded": false,
+      "groundingNote": null,
       "error": null
     },
     {
@@ -1288,6 +1320,7 @@
       ],
       "match": null,
       "grounded": false,
+      "groundingNote": null,
       "error": null
     },
     {
@@ -1327,6 +1360,7 @@
       ],
       "match": null,
       "grounded": false,
+      "groundingNote": null,
       "error": null
     },
     {
@@ -1367,6 +1401,7 @@
       ],
       "match": null,
       "grounded": false,
+      "groundingNote": null,
       "error": null
     },
     {
@@ -1406,6 +1441,7 @@
       ],
       "match": null,
       "grounded": false,
+      "groundingNote": null,
       "error": null
     },
     {
@@ -1439,6 +1475,7 @@
       ],
       "match": null,
       "grounded": false,
+      "groundingNote": null,
       "error": null
     },
     {
@@ -1472,6 +1509,7 @@
       ],
       "match": null,
       "grounded": false,
+      "groundingNote": null,
       "error": null
     },
     {
@@ -1518,6 +1556,7 @@
       ],
       "match": "domain",
       "grounded": false,
+      "groundingNote": null,
       "error": null
     },
     {
@@ -1557,6 +1596,7 @@
       ],
       "match": "domain",
       "grounded": false,
+      "groundingNote": null,
       "error": null
     },
     {
@@ -1597,6 +1637,7 @@
       ],
       "match": null,
       "grounded": false,
+      "groundingNote": null,
       "error": null
     },
     {
@@ -1636,6 +1677,7 @@
       ],
       "match": "domain",
       "grounded": false,
+      "groundingNote": null,
       "error": null
     },
     {
@@ -1676,6 +1718,7 @@
       ],
       "match": null,
       "grounded": false,
+      "groundingNote": null,
       "error": null
     },
     {
@@ -1710,6 +1753,7 @@
       ],
       "match": null,
       "grounded": false,
+      "groundingNote": null,
       "error": null
     },
     {
@@ -1743,6 +1787,7 @@
       ],
       "match": null,
       "grounded": false,
+      "groundingNote": null,
       "error": null
     },
     {
@@ -1776,6 +1821,7 @@
       ],
       "match": null,
       "grounded": false,
+      "groundingNote": null,
       "error": null
     },
     {
@@ -1809,6 +1855,7 @@
       ],
       "match": null,
       "grounded": false,
+      "groundingNote": null,
       "error": null
     },
     {
@@ -1848,6 +1895,7 @@
       ],
       "match": null,
       "grounded": false,
+      "groundingNote": null,
       "error": null
     },
     {
@@ -1881,6 +1929,7 @@
       ],
       "match": null,
       "grounded": false,
+      "groundingNote": null,
       "error": null
     },
     {
@@ -1915,6 +1964,7 @@
       ],
       "match": null,
       "grounded": false,
+      "groundingNote": null,
       "error": null
     },
     {
@@ -1954,6 +2004,7 @@
       ],
       "match": null,
       "grounded": false,
+      "groundingNote": null,
       "error": null
     },
     {
@@ -1994,6 +2045,7 @@
       ],
       "match": null,
       "grounded": false,
+      "groundingNote": null,
       "error": null
     },
     {
@@ -2028,6 +2080,7 @@
       ],
       "match": null,
       "grounded": false,
+      "groundingNote": null,
       "error": null
     },
     {
@@ -2062,6 +2115,7 @@
       ],
       "match": null,
       "grounded": false,
+      "groundingNote": null,
       "error": null
     },
     {
@@ -2101,6 +2155,7 @@
       ],
       "match": null,
       "grounded": false,
+      "groundingNote": null,
       "error": null
     },
     {
@@ -2134,6 +2189,7 @@
       ],
       "match": null,
       "grounded": false,
+      "groundingNote": null,
       "error": null
     },
     {
@@ -2173,6 +2229,7 @@
       ],
       "match": null,
       "grounded": false,
+      "groundingNote": null,
       "error": null
     },
     {
@@ -2218,6 +2275,7 @@
       ],
       "match": "domain",
       "grounded": false,
+      "groundingNote": null,
       "error": null
     },
     {
@@ -2251,6 +2309,7 @@
       ],
       "match": null,
       "grounded": false,
+      "groundingNote": null,
       "error": null
     },
     {
@@ -2284,6 +2343,7 @@
       ],
       "match": null,
       "grounded": false,
+      "groundingNote": null,
       "error": null
     },
     {
@@ -2323,6 +2383,7 @@
       ],
       "match": null,
       "grounded": false,
+      "groundingNote": null,
       "error": null
     },
     {
@@ -2356,6 +2417,7 @@
       ],
       "match": null,
       "grounded": false,
+      "groundingNote": null,
       "error": null
     },
     {
@@ -2395,6 +2457,7 @@
       ],
       "match": null,
       "grounded": false,
+      "groundingNote": null,
       "error": null
     },
     {
@@ -2428,6 +2491,7 @@
       ],
       "match": null,
       "grounded": false,
+      "groundingNote": null,
       "error": null
     },
     {
@@ -2467,6 +2531,7 @@
       ],
       "match": null,
       "grounded": false,
+      "groundingNote": null,
       "error": null
     },
     {
@@ -2506,6 +2571,7 @@
       ],
       "match": null,
       "grounded": false,
+      "groundingNote": null,
       "error": null
     },
     {
@@ -2545,6 +2611,7 @@
       ],
       "match": "domain",
       "grounded": false,
+      "groundingNote": null,
       "error": null
     },
     {
@@ -2585,6 +2652,7 @@
       ],
       "match": "domain",
       "grounded": false,
+      "groundingNote": null,
       "error": null
     },
     {
@@ -2624,6 +2692,7 @@
       ],
       "match": null,
       "grounded": false,
+      "groundingNote": null,
       "error": null
     },
     {
@@ -2663,6 +2732,7 @@
       ],
       "match": null,
       "grounded": false,
+      "groundingNote": null,
       "error": null
     },
     {
@@ -2696,6 +2766,7 @@
       ],
       "match": null,
       "grounded": false,
+      "groundingNote": null,
       "error": null
     },
     {
@@ -2735,6 +2806,7 @@
       ],
       "match": null,
       "grounded": false,
+      "groundingNote": null,
       "error": null
     },
     {
@@ -2775,6 +2847,7 @@
       ],
       "match": null,
       "grounded": false,
+      "groundingNote": null,
       "error": null
     },
     {
@@ -2814,6 +2887,7 @@
       ],
       "match": null,
       "grounded": false,
+      "groundingNote": null,
       "error": null
     },
     {
@@ -2853,6 +2927,7 @@
       ],
       "match": null,
       "grounded": false,
+      "groundingNote": null,
       "error": null
     },
     {
@@ -2892,6 +2967,7 @@
       ],
       "match": null,
       "grounded": false,
+      "groundingNote": null,
       "error": null
     },
     {
@@ -2937,6 +3013,7 @@
       ],
       "match": "domain",
       "grounded": false,
+      "groundingNote": null,
       "error": null
     },
     {
@@ -2971,6 +3048,7 @@
       ],
       "match": null,
       "grounded": false,
+      "groundingNote": null,
       "error": null
     },
     {
@@ -3010,6 +3088,7 @@
       ],
       "match": null,
       "grounded": false,
+      "groundingNote": null,
       "error": null
     },
     {
@@ -3049,7 +3128,11 @@
       ],
       "match": "domain",
       "grounded": false,
+      "groundingNote": null,
       "error": null
     }
-  ]
+  ],
+  "searchBaseline": false,
+  "grounding": "not-applicable",
+  "groundingNote": "Demo answers are simulated. They are not an AI-search baseline."
 }

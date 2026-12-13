@@ -1,3 +1,4 @@
+import { summarizeGrounding } from "./grounding";
 import { isTrackedBusiness, normalizeName } from "./mention";
 import type {
   Aggregates,
@@ -43,12 +44,13 @@ export function prepareRuns(runs: VisibilityRun[]): VisibilityRun[] {
     const engines = ENGINE_ORDER.filter((engine) =>
       [...byKey.values()].some((result) => result.engine === engine),
     );
-    merged.push({
+    const draft = {
       ...latest,
       id: `${latest.mode}-${day}`,
       engines,
       results: [...byKey.values()],
-    });
+    };
+    merged.push({ ...draft, ...summarizeGrounding(draft) });
   }
 
   return merged.sort((a, b) => a.ranAt.localeCompare(b.ranAt));

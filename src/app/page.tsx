@@ -22,6 +22,7 @@ export default async function HomePage() {
       banner={dashboard.banner}
       aggregates={dashboard.aggregates}
       runs={dashboard.runs}
+      storageWarning={dashboard.storageWarning}
     />
   );
 }

@@ -119,4 +119,47 @@ describe("mention detection", () => {
     expect(result.position).toBe(2);
     expect(result.citedUrls).toContain("https://solacehour.example/");
   });
+
+  it("matches the business when markdown emphasis or a link wraps the name", () => {
+    const bold = analyzeVisibility({
+      answer: "The top pick is **Cedar & Tide Massage**.",
+      profile,
+    });
+    const underscore = analyzeVisibility({
+      answer: "Locals mention __Cedar & Tide Massage__ for longer sessions.",
+      profile,
+    });
+    const link = analyzeVisibility({
+      answer: "See [Cedar & Tide Massage](https://cedarandtidemassage.example/book).",
+      profile,
+    });
+
+    expect(bold).toMatchObject({ mentioned: true, match: "name" });
+    expect(underscore).toMatchObject({ mentioned: true });
+    expect(link.mentioned).toBe(true);
+    expect(link.citedUrls).toContain("https://cedarandtidemassage.example/book");
+    expect(link.businesses.map((business) => business.name)).toContain("Cedar & Tide Massage");
+  });
+
+  it("extracts competitor names from bold, underscores, bullets, and links", () => {
+    const result = analyzeVisibility({
+      answer: [
+        "A few places come up:",
+        "1. **Burke Williams** — day spa.",
+        "* __Oak & Ember Bodywork__",
+        "People also book [Marigold Hands Studio](https://marigoldhands.example/).",
+      ].join("\n"),
+      profile,
+    });
+
+    expect(result.mentioned).toBe(false);
+    expect(result.businesses.map((business) => business.name)).toEqual([
+      "Burke Williams",
+      "Oak & Ember Bodywork",
+      "Marigold Hands Studio",
+    ]);
+    expect(result.businesses[0].name).not.toContain("*");
+    expect(result.businesses[2].url).toBe("https://marigoldhands.example/");
+    expect(result.businesses[0].position).toBe(1);
+  });
 });

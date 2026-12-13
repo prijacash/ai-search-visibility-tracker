@@ -67,6 +67,9 @@ That writes a gitignored JSON file under `data/runs/`. Refresh the dashboard to 
 | `ANTHROPIC_MODEL` | No | Defaults to `claude-haiku-4-5`. |
 | `CRON_SECRET` | For `/api/cron` | Long random string. Vercel sends it as `Authorization: Bearer …`. |
 | `CHECK_DELAY_MS` | No | Pause between live calls. Default `300`. Demo runs do not wait. |
+| `SUPABASE_URL` | For cron persistence | Project URL. Leave this and the key empty to keep JSON files. |
+| `SUPABASE_SERVICE_ROLE_KEY` | For cron persistence | Service role key. Server only. |
+| `SUPABASE_RUNS_TABLE` | No | Defaults to `visibility_runs`. |
 
 Never commit real keys. `.env.local` is gitignored.
 
@@ -74,7 +77,21 @@ Never commit real keys. `.env.local` is gitignored.
 
 [`vercel.json`](vercel.json) schedules `GET /api/cron` for Mondays at 15:00 UTC. The route refuses every request unless `CRON_SECRET` matches.
 
-Vercel’s filesystem is read-only, so the cron can compute a run and then fail to save it. The response says so. Persistent cron storage needs a `RunStore` backed by Supabase or Vercel Blob. Until that exists, `npm run check` on a writable machine is the path that actually keeps history. Short function limits can also time out a full grounded run of 20 questions; the CLI does not have that limit.
+Vercel’s filesystem is read-only, so a cron that only writes `data/runs` cannot keep history. Set the Supabase variables below and the same cron saves each run to Postgres. Without those variables, `npm run check` on a writable machine is the path that saves a run. Short function limits can also time out a full grounded run of 20 questions; the CLI does not have that limit.
+
+### Saving runs in Supabase
+
+Local JSON stays the default. Demo mode does not need a database. Postgres turns on only when both `SUPABASE_URL` and `SUPABASE_SERVICE_ROLE_KEY` are set. The dashboard and the cron then read and write that store instead of `data/runs`.
+
+Supabase fits this better than a file bucket: a run is a dated record you list and replace, not an opaque blob.
+
+1. Create a Supabase project.
+2. Open the SQL editor and run [`supabase/migrations/20261213120000_visibility_runs.sql`](supabase/migrations/20261213120000_visibility_runs.sql). That creates `visibility_runs` and turns on row level security with no policies, so the public anon key cannot read it.
+3. In Project Settings → API, copy the project URL and the **service role** key. Do not use the anon key, and do not prefix the secret with `NEXT_PUBLIC_`.
+4. Put both values in `.env.local` for local checks, and in the Vercel project’s environment for the weekly cron.
+5. Redeploy after the Vercel env vars change. The next Monday run (or a manual cron call) should return `"storage": "supabase"` and `"persisted": true`.
+
+Leave both variables empty to stay on local JSON files. Setting only one of them is an error, so a half-configured cron fails loudly instead of pretending it saved.
 
 Try the route locally:
 
@@ -87,11 +104,13 @@ curl -H "Authorization: Bearer dev-secret" http://localhost:3000/api/cron
 
 Each adapter returns prose, a structured list of businesses, and any citation URLs. Mention detection then:
 
-- matches the business name and aliases case-insensitively, treating `&` and `and` as the same
+- matches the business name and aliases case-insensitively, treating `&` and `and` as the same, including when the name is wrapped in markdown such as `**Burke Williams**`, `__Burke Williams__`, or `[Burke Williams](https://…)`
 - matches the website host in the answer or in cited URLs, including a `www` prefix
 - allows a one-character typo on the distinctive words, but only when those words still sit next to each other
 
-Competitors are the other names in the model’s list, or in a numbered list when the model forgets the JSON. The tracked business is removed from that leaderboard.
+Competitors are the other names in the model’s list, in a numbered or bulleted list, or in bold and markdown links when the model forgets the JSON. The tracked business is removed from that leaderboard.
+
+A live run is an AI-search baseline only when every successful Gemini answer used Google Search grounding. If grounding comes back `429 RESOURCE_EXHAUSTED` (common on the free tier), that question is asked again without the search tool. The answer is kept, `grounded` is false, and the run is labeled ungrounded so it is not treated as a baseline. A quota error on the ungrounded retry, or any other failure, is still stored as an error.
 
 The prompts do not include your business name. The question text is the whole user message.
 
@@ -128,7 +147,8 @@ npm run generate:samples
 - `config/business.json` — business profile and questions
 - `src/lib/engines` — adapter interface, Gemini, and the OpenAI / Perplexity / Anthropic stubs
 - `src/lib/mention.ts` — name, alias, domain, and fuzzy matching
-- `src/lib/storage` — `RunStore`. v1 writes `data/runs/<timestamp>.json`
+- `src/lib/storage` — `RunStore`. JSON files by default; Supabase when both env vars are set
+- `supabase/migrations` — SQL for the `visibility_runs` table
 - `src/lib/runner.ts` — shared by `npm run check` and `/api/cron`
 - `src/app/page.tsx` — the dashboard
 - `data/runs/sample-*.json` — eight weeks of fictional history
@@ -137,7 +157,7 @@ npm run generate:samples
 
 Demo mode is free and makes no API calls.
 
-Gemini is the intended live engine. The default model is `gemini-3.5-flash-lite` on the Gemini Developer API, which has a free tier. Google Search grounding is requested on every Gemini call. On current Gemini 3 models that grounding includes a monthly pool of free search queries and is billed per query after that. A weekly batch of about twenty questions stays small, but free-tier projects are sometimes blocked from grounding. When the API rejects the search tool, this app retries once without it and marks the answer as not grounded. Confirm the live quota in Google AI Studio before you leave a cron running.
+Gemini is the intended live engine. The default model is `gemini-3.5-flash-lite` on the Gemini Developer API, which has a free tier. Google Search grounding is requested on every Gemini call. On current Gemini 3 models that grounding includes a monthly pool of free search queries and is billed per query after that. A weekly batch of about twenty questions stays small, but the free tier often rejects the search tool with `429 RESOURCE_EXHAUSTED`. This app then retries that question once without grounding and marks the run so the dashboard does not present it as an AI-search baseline. A second 429, from the ungrounded call, is reported as a real quota error. Confirm the live quota in Google AI Studio before you leave a cron running.
 
 OpenAI, Perplexity, and Anthropic are pay-as-you-go. They are off until you set a key. A twenty-question week is usually cents to a few dollars, depending on the model. Override the model env vars if a default id has been retired. Prices move; check the vendor’s pricing page.
 
@@ -150,11 +170,10 @@ npm test
 npm run build
 ```
 
-Tests cover mention detection, run aggregation, the demo history, cron auth, and a keyless runner pass.
+Tests cover mention detection (including markdown names), Gemini’s grounding fallback, run aggregation, the demo history, cron auth, storage selection, and a keyless runner pass.
 
 ## Roadmap
 
-- `RunStore` implementation on Supabase or Vercel Blob, so the Monday cron keeps history
 - auth in front of the dashboard
 - an alert when mention rate drops or a question goes invisible
 - per-question trend lines and CSV export
@@ -163,4 +182,4 @@ Tests cover mention detection, run aggregation, the demo history, cron auth, and
 
 ## What v1 does not do
 
-It does not deploy itself, and it does not merge its own pull request. It does not log into a real client account. It does not persist cron output on Vercel. It does not try to influence the models; it only records what they already say.
+It does not deploy itself, and it does not merge its own pull request. It does not log into a real client account. Cron history on Vercel persists only after you run the SQL migration and set the two Supabase variables. It does not try to influence the models; it only records what they already say.

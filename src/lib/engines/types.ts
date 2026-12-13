@@ -5,6 +5,7 @@ export interface EngineAnswer {
   citedUrls: string[];
   businesses: ExtractedBusiness[];
   grounded: boolean;
+  groundingNote: string | null;
 }
 
 export interface EngineAdapter {

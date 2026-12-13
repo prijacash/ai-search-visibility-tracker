@@ -75,12 +75,69 @@ async function callGemini(
   }
 
   const structured = extractStructuredAnswer(read.text);
+  const grounded = options.grounding && read.grounded;
   return {
     answer: structured.answer,
     businesses: structured.businesses,
     citedUrls: uniqueUrls([...read.urls, ...extractUrls(structured.answer)]),
-    grounded: options.grounding && read.grounded,
+    grounded,
+    groundingNote:
+      options.grounding && !read.grounded
+        ? "Gemini did not use Google Search for this answer. It is not an AI-search baseline."
+        : null,
   };
+}
+
+function ungroundedNote(reason: string): string {
+  const detail = reason.replace(/\s+/g, " ").trim().slice(0, 180);
+  return `Google Search grounding was unavailable (${detail}). This answer is ungrounded and is not an AI-search baseline.`;
+}
+
+/**
+ * Free-tier Google Search grounding often returns 429 RESOURCE_EXHAUSTED.
+ * That failure is specific to the grounded call: retry once without the search
+ * tool and label the answer so it cannot be mistaken for a search baseline.
+ * A 429 on the ungrounded retry is a real quota error and is not swallowed.
+ */
+export async function askGemini(question: string): Promise<EngineAnswer> {
+  const apiKey = process.env.GEMINI_API_KEY?.trim();
+  if (!apiKey) {
+    throw new EngineRequestError("GEMINI_API_KEY is not set.", 401, true);
+  }
+  const model = process.env.GEMINI_MODEL?.trim() || DEFAULT_GEMINI_MODEL;
+  const variants = [
+    { grounding: true, thinking: supportsThinking(model) },
+    { grounding: false, thinking: supportsThinking(model) },
+    { grounding: false, thinking: false },
+  ];
+
+  let groundingFailure: string | null = null;
+  let lastError: unknown;
+  for (let index = 0; index < variants.length; index += 1) {
+    const variant = variants[index];
+    try {
+      const answer = await callGemini(model, apiKey, question, variant);
+      if (groundingFailure && !answer.grounded) {
+        return { ...answer, grounded: false, groundingNote: ungroundedNote(groundingFailure) };
+      }
+      return answer;
+    } catch (error) {
+      lastError = error;
+      const requestError = error instanceof EngineRequestError ? error : null;
+      if (requestError?.status === 429) {
+        if (variant.grounding && !requestError.fatal) {
+          groundingFailure = requestError.message;
+          continue;
+        }
+        throw error;
+      }
+      const retry =
+        requestError !== null && !requestError.fatal && (requestError.status === 400 || requestError.status === 0);
+      if (retry && variant.grounding) groundingFailure = requestError.message;
+      if (!retry || index === variants.length - 1) throw error;
+    }
+  }
+  throw lastError;
 }
 
 export const geminiAdapter: EngineAdapter = {
@@ -90,29 +147,7 @@ export const geminiAdapter: EngineAdapter = {
   isConfigured() {
     return Boolean(process.env.GEMINI_API_KEY?.trim());
   },
-  async ask({ question }) {
-    const apiKey = process.env.GEMINI_API_KEY?.trim();
-    if (!apiKey) {
-      throw new EngineRequestError("GEMINI_API_KEY is not set.", 401, true);
-    }
-    const model = process.env.GEMINI_MODEL?.trim() || DEFAULT_GEMINI_MODEL;
-    const variants = [
-      { grounding: true, thinking: supportsThinking(model) },
-      { grounding: false, thinking: supportsThinking(model) },
-      { grounding: false, thinking: false },
-    ];
-
-    let lastError: unknown;
-    for (let index = 0; index < variants.length; index += 1) {
-      try {
-        return await callGemini(model, apiKey, question, variants[index]);
-      } catch (error) {
-        lastError = error;
-        const retry =
-          error instanceof EngineRequestError && !error.fatal && (error.status === 400 || error.status === 0);
-        if (!retry || index === variants.length - 1) throw error;
-      }
-    }
-    throw lastError;
+  ask({ question }) {
+    return askGemini(question);
   },
 };
