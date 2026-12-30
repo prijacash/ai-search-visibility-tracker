@@ -12,10 +12,11 @@ export class EngineRequestError extends Error {
 
 function errorMessage(payload: unknown, fallback: string): string {
   if (payload && typeof payload === "object" && "error" in payload) {
-    const error = (payload as { error?: { message?: unknown } }).error;
-    if (typeof error?.message === "string" && error.message.trim()) {
-      return error.message.trim().slice(0, 400);
-    }
+    const error = (payload as { error?: { message?: unknown; status?: unknown } }).error;
+    const status = typeof error?.status === "string" ? error.status.trim() : "";
+    const message = typeof error?.message === "string" ? error.message.trim() : "";
+    const combined = [status, message].filter(Boolean).join(": ");
+    if (combined) return combined.slice(0, 400);
   }
   return fallback.slice(0, 400);
 }

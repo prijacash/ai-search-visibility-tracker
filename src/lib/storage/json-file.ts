@@ -1,5 +1,6 @@
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
+import { normalizeRun } from "../grounding";
 import type { VisibilityRun } from "../types";
 import type { RunStore } from "./types";
 
@@ -21,7 +22,7 @@ export class JsonFileRunStore implements RunStore {
     for (const file of files) {
       try {
         const parsed = JSON.parse(readFileSync(path.join(this.directory, file), "utf8")) as unknown;
-        if (isRun(parsed)) runs.push(parsed);
+        if (isRun(parsed)) runs.push(normalizeRun(parsed));
       } catch (error) {
         const message = error instanceof Error ? error.message : "unknown error";
         console.warn(`Skipping unreadable run file ${file}: ${message}`);

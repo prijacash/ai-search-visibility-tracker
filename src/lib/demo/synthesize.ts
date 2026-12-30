@@ -80,6 +80,7 @@ export interface DemoAnswer {
   citedUrls: string[];
   businesses: ExtractedBusiness[];
   grounded: boolean;
+  groundingNote: string | null;
 }
 
 export function synthesizeDemoAnswer(input: {
@@ -127,5 +128,6 @@ export function synthesizeDemoAnswer(input: {
       url: entry.url,
     })),
     grounded: false,
+    groundingNote: null,
   };
 }

@@ -19,6 +19,12 @@ async function main() {
   if (report.warning) console.log(report.warning);
   console.log(`Mentioned: ${mentioned}/${successful.length || report.run.results.length}`);
   console.log(`Errors: ${errors}`);
+  console.log(
+    report.run.searchBaseline
+      ? "AI-search baseline: yes (Gemini answers used Google Search grounding)"
+      : `AI-search baseline: no (${report.run.grounding})`,
+  );
+  if (report.run.groundingNote) console.log(report.run.groundingNote);
 
   const samples = report.run.results.filter((result) => result.error).slice(0, 3);
   for (const result of samples) {

@@ -7,9 +7,27 @@ import { ENGINE_LABELS, ENGINE_ORDER } from "../lib/types";
 function cell(result: QuestionResult | undefined): { state: string; label: string; detail?: string } {
   if (!result) return { state: "empty", label: "—" };
   if (result.error) return { state: "error", label: "Error", detail: result.error };
-  if (!result.mentioned) return { state: "miss", label: "Miss" };
-  if (result.position) return { state: "hit", label: `#${result.position}` };
-  return { state: "hit", label: "Yes" };
+  const note = result.groundingNote ?? undefined;
+  if (!result.mentioned) return { state: "miss", label: "Miss", detail: note };
+  if (result.position) return { state: "hit", label: `#${result.position}`, detail: note };
+  return { state: "hit", label: "Yes", detail: note };
+}
+
+function baselineWarning(runs: VisibilityRun[]): { title: string; body: string } | null {
+  const live = runs.filter((run) => run.mode === "live");
+  const weak = live.filter((run) => run.grounding === "ungrounded" || run.grounding === "mixed");
+  if (weak.length === 0) return null;
+  const everyRunUngrounded = weak.length === live.length && weak.every((run) => run.grounding === "ungrounded");
+  if (everyRunUngrounded) {
+    return {
+      title: "Ungrounded — not an AI-search baseline",
+      body: "Gemini answered without Google Search grounding, usually because the free-tier search quota returned 429. The mention counts are still recorded, but this history is not a measurement of AI search.",
+    };
+  }
+  return {
+    title: "Some runs are not an AI-search baseline",
+    body: "At least one saved run includes Gemini answers that did not use Google Search grounding. Do not treat those answers as an AI-search measurement.",
+  };
 }
 
 function Snapshot({
@@ -71,11 +89,13 @@ export function Dashboard({
   banner,
   aggregates,
   runs,
+  storageWarning = null,
 }: {
   config: TrackerConfig;
   banner: Banner;
   aggregates: Aggregates;
   runs: VisibilityRun[];
+  storageWarning?: string | null;
 }) {
   const { business } = config;
   const latest = runs[runs.length - 1] ?? null;
@@ -83,6 +103,7 @@ export function Dashboard({
   const topCompetitors = aggregates.competitors.slice(0, 8);
   const hiddenCompetitors = aggregates.competitors.length - topCompetitors.length;
   const demo = banner.tone !== "live";
+  const baseline = baselineWarning(runs);
 
   return (
     <main className="page">
@@ -102,6 +123,20 @@ export function Dashboard({
         <strong>{banner.title}</strong>
         <p>{banner.body}</p>
       </div>
+
+      {storageWarning ? (
+        <div className="banner" data-tone="waiting" data-testid="storage-warning">
+          <strong>Could not read saved runs</strong>
+          <p>{storageWarning}</p>
+        </div>
+      ) : null}
+
+      {baseline ? (
+        <div className="banner" data-tone="ungrounded" data-testid="baseline-warning">
+          <strong>{baseline.title}</strong>
+          <p>{baseline.body}</p>
+        </div>
+      ) : null}
 
       <dl className="stats">
         <div>
@@ -242,7 +277,15 @@ export function Dashboard({
       <section className="card" aria-labelledby="snapshot-heading">
         <div className="section-head">
           <h2 id="snapshot-heading">Latest run</h2>
-          <p>Every tracked question on the newest snapshot{demo ? ", using sample answers" : ""}.</p>
+          <p>
+            Every tracked question on the newest snapshot{demo ? ", using sample answers" : ""}.
+            {latest && !demo && latest.searchBaseline === false
+              ? ` ${latest.groundingNote ?? "This snapshot is not an AI-search baseline."}`
+              : ""}
+            {latest && !demo && latest.searchBaseline
+              ? " Gemini answers in this snapshot used Google Search grounding."
+              : ""}
+          </p>
         </div>
         <Snapshot run={latest} questions={config.questions} />
       </section>

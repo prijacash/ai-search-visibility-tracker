@@ -94,6 +94,13 @@ body {
   border-color: #c7e4d8;
 }
 
+.banner[data-tone="ungrounded"] {
+  background: #f8e4e0;
+  border-color: #e3b2a8;
+}
+
+.banner[data-tone="ungrounded"] strong { color: var(--bad); }
+
 .banner[data-tone="live"] strong { color: var(--accent); }
 
 .stats {

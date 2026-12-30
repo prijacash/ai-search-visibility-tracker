@@ -13,6 +13,9 @@ export type MatchKind = "name" | "alias" | "domain" | "fuzzy";
 
 export type RunMode = "demo" | "live";
 
+/** Whether Gemini answers in a run used Google Search grounding. */
+export type GroundingKind = "grounded" | "ungrounded" | "mixed" | "not-applicable";
+
 export interface BusinessProfile {
   name: string;
   city: string;
@@ -49,6 +52,8 @@ export interface QuestionResult {
   businesses: ExtractedBusiness[];
   match: MatchKind | null;
   grounded: boolean;
+  /** Why this answer is not a grounded AI-search measurement, when that is the case. */
+  groundingNote: string | null;
   error: string | null;
 }
 
@@ -60,6 +65,13 @@ export interface VisibilityRun {
   business: BusinessProfile;
   engines: EngineId[];
   results: QuestionResult[];
+  /**
+   * True only for a live run whose successful Gemini answers all used Google Search.
+   * Demo runs and ungrounded fallbacks are never a baseline.
+   */
+  searchBaseline: boolean;
+  grounding: GroundingKind;
+  groundingNote: string | null;
 }
 
 export interface EngineDayStat {

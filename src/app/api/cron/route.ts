@@ -1,5 +1,6 @@
 import { authorizeCron } from "../../../lib/cron-auth";
 import { runVisibilityCheck } from "../../../lib/runner";
+import { activeStoreKind } from "../../../lib/storage";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -23,6 +24,10 @@ export async function GET(request: Request) {
       ranAt: report.run.ranAt,
       path: report.filePath,
       engines: report.run.engines,
+      storage: activeStoreKind(),
+      searchBaseline: report.run.searchBaseline,
+      grounding: report.run.grounding,
+      groundingNote: report.run.groundingNote,
       mentioned,
       total: successful.length,
       errors: report.run.results.length - successful.length,

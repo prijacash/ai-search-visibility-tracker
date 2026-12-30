@@ -74,8 +74,19 @@ export function extractStructuredAnswer(raw: string): { answer: string; business
   return { answer: raw.trim(), businesses: [] };
 }
 
+/** Drop emphasis markers and keep the visible label of a markdown link. */
+export function stripInlineMarkdown(value: string): string {
+  return value
+    .replace(/!\[([^\]]*)\]\([^)]*\)/g, "$1")
+    .replace(/\[([^\]]+)\]\([^)]*\)/g, "$1")
+    .replace(/\*\*|__/g, "")
+    .replace(/^[*_]+|[*_]+$/g, "")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
 export function looksLikeBusinessName(name: string): boolean {
-  const words = name.replace(/\s+/g, " ").trim().split(" ");
+  const words = stripInlineMarkdown(name).split(" ").filter(Boolean);
   if (words.length < 2 || words.length > 6) return false;
   return words.every((word) => CONNECTORS.has(word.toLowerCase()) || /^[A-Z0-9]/.test(word));
 }
@@ -89,10 +100,32 @@ export function parseNumberedBusinesses(answer: string): ExtractedBusiness[] {
     const urlMatch = body.match(/https?:\/\/[^\s<>"')\]]+/i);
     const url = urlMatch ? cleanUrl(urlMatch[0]) : null;
     const withoutUrl = urlMatch ? body.replace(urlMatch[0], "") : body;
-    const name = withoutUrl.split(/\s+[—–-]\s+/)[0].replace(/[.:;,]+$/g, "").trim();
+    const name = stripInlineMarkdown(withoutUrl.split(/\s+[—–-]\s+/)[0].replace(/[.:;,]+$/g, ""));
     if (!looksLikeBusinessName(name)) continue;
     const position = match[1] ? Number(match[1]) : found.length + 1;
     found.push({ name, position, url });
+  }
+  return found;
+}
+
+/**
+ * Names models wrap in bold, underscores, or markdown links instead of a plain list.
+ * List parsing still supplies the position when the same name is also a bullet.
+ */
+export function parseMarkdownBusinesses(answer: string): ExtractedBusiness[] {
+  const found: ExtractedBusiness[] = [];
+  const links = answer.matchAll(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g);
+  for (const match of links) {
+    const name = stripInlineMarkdown(match[1]);
+    if (!looksLikeBusinessName(name)) continue;
+    found.push({ name, position: found.length + 1, url: cleanUrl(match[2]) });
+  }
+
+  const emphasis = answer.matchAll(/(?:\*\*|__)([^*\n][\s\S]*?)\1/g);
+  for (const match of emphasis) {
+    const name = stripInlineMarkdown(match[1]);
+    if (!looksLikeBusinessName(name)) continue;
+    found.push({ name, position: found.length + 1, url: null });
   }
   return found;
 }
